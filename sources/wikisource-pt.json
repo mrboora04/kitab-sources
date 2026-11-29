@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-pt",
   "name": "Wikisource (Português)",
-  "version": 2,
+  "version": 3,
   "lang": "pt",
   "license": "Public domain and freely licensed texts",
   "site": "https://pt.wikisource.org",
@@ -34,7 +34,8 @@
     },
     "skip": {
       "title": "/"
-    }
+    },
+    "match": "title"
   },
   "browse": [
     {

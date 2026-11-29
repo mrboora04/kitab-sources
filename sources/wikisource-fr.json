@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-fr",
   "name": "Wikisource (Français)",
-  "version": 2,
+  "version": 3,
   "lang": "fr",
   "license": "Public domain and freely licensed texts",
   "site": "https://fr.wikisource.org",
@@ -34,7 +34,8 @@
     },
     "skip": {
       "title": "/"
-    }
+    },
+    "match": "title"
   },
   "browse": [
     {

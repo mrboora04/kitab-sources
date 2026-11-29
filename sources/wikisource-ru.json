@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-ru",
   "name": "Wikisource (Русский)",
-  "version": 2,
+  "version": 3,
   "lang": "ru",
   "license": "Public domain and freely licensed texts",
   "site": "https://ru.wikisource.org",
@@ -34,7 +34,8 @@
     },
     "skip": {
       "title": "/"
-    }
+    },
+    "match": "title"
   },
   "browse": [
     {

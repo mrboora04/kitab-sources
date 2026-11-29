@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-it",
   "name": "Wikisource (Italiano)",
-  "version": 2,
+  "version": 3,
   "lang": "it",
   "license": "Public domain and freely licensed texts",
   "site": "https://it.wikisource.org",
@@ -34,7 +34,8 @@
     },
     "skip": {
       "title": "/"
-    }
+    },
+    "match": "title"
   },
   "browse": [
     {
