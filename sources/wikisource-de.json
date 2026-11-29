@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-de",
   "name": "Wikisource (Deutsch)",
-  "version": 2,
+  "version": 3,
   "lang": "de",
   "license": "Public domain and freely licensed texts",
   "site": "https://de.wikisource.org",
@@ -13,11 +13,11 @@
   ],
   "type": "json",
   "search": {
-    "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
     "list": "query.search",
     "pager": {
       "total": "query.searchinfo.totalhits",
-      "per": 24
+      "per": 50
     },
     "map": {
       "id": "pageid",
@@ -31,28 +31,31 @@
           }
         }
       ]
+    },
+    "skip": {
+      "title": "/"
     }
   },
   "browse": [
     {
       "key": "romane",
       "label": "Romane",
-      "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Roman%22"
+      "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Roman%22"
     },
     {
       "key": "maerchen",
       "label": "Märchen",
-      "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22M%C3%A4rchen%22"
+      "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22M%C3%A4rchen%22"
     },
     {
       "key": "lyrik",
       "label": "Lyrik",
-      "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3AGedicht%7CGedichte%7CLyrik%7CBallade"
+      "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3AGedicht%7CGedichte%7CLyrik%7CBallade"
     },
     {
       "key": "drama",
       "label": "Drama",
-      "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Drama%22"
+      "url": "https://de.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Drama%22"
     }
   ]
 }

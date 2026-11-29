@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-es",
   "name": "Wikisource (Español)",
-  "version": 2,
+  "version": 3,
   "lang": "es",
   "license": "Public domain and freely licensed texts",
   "site": "https://es.wikisource.org",
@@ -13,11 +13,11 @@
   ],
   "type": "json",
   "search": {
-    "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
     "list": "query.search",
     "pager": {
       "total": "query.searchinfo.totalhits",
-      "per": 24
+      "per": 50
     },
     "map": {
       "id": "pageid",
@@ -31,28 +31,31 @@
           }
         }
       ]
+    },
+    "skip": {
+      "title": "/"
     }
   },
   "browse": [
     {
       "key": "novelas",
       "label": "Novelas",
-      "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Novelas%22"
+      "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Novelas%22"
     },
     {
       "key": "cuentos",
       "label": "Cuentos",
-      "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Cuentos%22"
+      "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Cuentos%22"
     },
     {
       "key": "poemas",
       "label": "Poemas",
-      "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3APoemas%7CPoes%C3%ADas%7CPoes%C3%ADa%7CPoemas%20de%20Espa%C3%B1a"
+      "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3APoemas%7CPoes%C3%ADas%7CPoes%C3%ADa%7CPoemas%20de%20Espa%C3%B1a"
     },
     {
       "key": "teatro",
       "label": "Teatro",
-      "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Teatro%22"
+      "url": "https://es.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Teatro%22"
     }
   ]
 }

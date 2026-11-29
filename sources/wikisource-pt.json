@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-pt",
   "name": "Wikisource (Português)",
-  "version": 1,
+  "version": 2,
   "lang": "pt",
   "license": "Public domain and freely licensed texts",
   "site": "https://pt.wikisource.org",
@@ -13,11 +13,11 @@
   ],
   "type": "json",
   "search": {
-    "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
     "list": "query.search",
     "pager": {
       "total": "query.searchinfo.totalhits",
-      "per": 24
+      "per": 50
     },
     "map": {
       "id": "pageid",
@@ -31,28 +31,31 @@
           }
         }
       ]
+    },
+    "skip": {
+      "title": "/"
     }
   },
   "browse": [
     {
       "key": "romances",
       "label": "Romances",
-      "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Romances%22"
+      "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Romances%22"
     },
     {
       "key": "contos",
       "label": "Contos",
-      "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Contos%22"
+      "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Contos%22"
     },
     {
       "key": "poemas",
       "label": "Poemas",
-      "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Poemas%22"
+      "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Poemas%22"
     },
     {
       "key": "teatro",
       "label": "Teatro",
-      "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Teatro%22"
+      "url": "https://pt.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Teatro%22"
     }
   ]
 }

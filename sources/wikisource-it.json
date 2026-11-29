@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-it",
   "name": "Wikisource (Italiano)",
-  "version": 1,
+  "version": 2,
   "lang": "it",
   "license": "Public domain and freely licensed texts",
   "site": "https://it.wikisource.org",
@@ -13,11 +13,11 @@
   ],
   "type": "json",
   "search": {
-    "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
     "list": "query.search",
     "pager": {
       "total": "query.searchinfo.totalhits",
-      "per": 24
+      "per": 50
     },
     "map": {
       "id": "pageid",
@@ -31,28 +31,31 @@
           }
         }
       ]
+    },
+    "skip": {
+      "title": "/"
     }
   },
   "browse": [
     {
       "key": "romanzi",
       "label": "Romanzi",
-      "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Romanzi%22"
+      "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Romanzi%22"
     },
     {
       "key": "racconti",
       "label": "Racconti",
-      "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Racconti%22"
+      "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Racconti%22"
     },
     {
       "key": "poesie",
       "label": "Poesie",
-      "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Poesie%22"
+      "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Poesie%22"
     },
     {
       "key": "teatro",
       "label": "Teatro",
-      "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=24&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Teatro%22"
+      "url": "https://it.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=incategory%3A%22Teatro%22"
     }
   ]
 }
