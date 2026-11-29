@@ -97,6 +97,58 @@
               "list": "ar"
             }
           ]
+        },
+        "hi": {
+          "mix": [
+            {
+              "source": "internet-archive",
+              "list": "popular"
+            },
+            {
+              "source": "internet-archive",
+              "list": "classics"
+            }
+          ]
+        },
+        "zh": {
+          "mix": [
+            {
+              "source": "internet-archive",
+              "list": "popular"
+            },
+            {
+              "source": "internet-archive",
+              "list": "classics"
+            }
+          ]
+        },
+        "ja": {
+          "mix": [
+            {
+              "source": "internet-archive",
+              "list": "popular"
+            },
+            {
+              "source": "internet-archive",
+              "list": "classics"
+            }
+          ]
+        },
+        "la": {
+          "mix": [
+            {
+              "source": "gutenberg",
+              "list": "popular"
+            },
+            {
+              "source": "internet-archive",
+              "list": "popular"
+            },
+            {
+              "source": "internet-archive",
+              "list": "classics"
+            }
+          ]
         }
       }
     },
