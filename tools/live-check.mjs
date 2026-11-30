@@ -159,7 +159,7 @@ for (const { def, builtin } of defs) {
   }
   if (builtin) r.builtin = true;
   status.sources[def.id] = r;
-  console.log(r.ok ? 'ok' : r.blocked ? 'could not be checked (the site blocks GitHub)' : r.working ? 'partly working' : 'NOT WORKING');
+  console.log(r.skipped ? 'skipped (' + r.skipped + ')' : r.ok ? 'ok' : r.blocked ? 'could not be checked (the site blocks GitHub)' : r.working ? 'partly working' : 'NOT WORKING');
   for (const p of parts) if (!p.ok) console.log(`   ✗ ${p.label || (p === r.search ? 'search' : 'download')}: ${p.error}`);
 }
 writeFileSync('status.json', JSON.stringify(status, null, 2) + '\n');
