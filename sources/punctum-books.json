@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "punctum-books",
+  "name": "punctum books",
+  "version": 1,
+  "lang": "multi",
+  "license": "Open-access books under Creative Commons licences (punctum books, an independent scholarly press)",
+  "site": "https://punctumbooks.com",
+  "icon": "📙",
+  "blurb": "Free, adventurous scholarly books: literature, art, philosophy and theory",
+  "hosts": [
+    "raw.githubusercontent.com",
+    "archive.org",
+    "iiif.archive.org",
+    "punctumbooks.com"
+  ],
+  "type": "catalog",
+  "catalog": "https://raw.githubusercontent.com/mrboora04/kitab-sources/main/catalogs/punctum-books.json",
+  "langFilter": {
+    "values": {
+      "en": "en",
+      "fr": "fr",
+      "de": "de",
+      "it": "it",
+      "la": "la"
+    }
+  },
+  "browse": [
+    {
+      "key": "new",
+      "label": "Newest",
+      "sort": "added"
+    },
+    {
+      "key": "literature",
+      "label": "Literature",
+      "where": {
+        "topic": "Literature"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "arts",
+      "label": "Arts",
+      "where": {
+        "topic": "Arts"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "philosophy",
+      "label": "Philosophy",
+      "where": {
+        "topic": "Philosophy"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "society",
+      "label": "Society",
+      "where": {
+        "topic": "Society"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "history",
+      "label": "History",
+      "where": {
+        "topic": "History"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "science",
+      "label": "Science",
+      "where": {
+        "topic": "Science"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "religion",
+      "label": "Religion",
+      "where": {
+        "topic": "Religion"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "education",
+      "label": "Education",
+      "where": {
+        "topic": "Education"
+      },
+      "sort": "added"
+    }
+  ]
+}

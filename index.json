@@ -47,6 +47,17 @@
       "license": "Free to read scans (Internet Archive)"
     },
     {
+      "id": "libretexts",
+      "name": "LibreTexts",
+      "lang": "multi",
+      "version": 1,
+      "file": "sources/libretexts.json",
+      "sha256": "2f9204b164764e76b623544e22f02eb73c4ee2cef2ee2b1ccfa02391d5fde80e",
+      "site": "https://libretexts.org",
+      "icon": "🧪",
+      "license": "Open textbooks under Creative Commons licences or in the public domain (LibreTexts, a US non-profit)"
+    },
+    {
       "id": "open-book-publishers",
       "name": "Open Book Publishers",
       "lang": "multi",
@@ -80,6 +91,17 @@
       "license": "Free, openly licensed college and school textbooks (CC BY)"
     },
     {
+      "id": "punctum-books",
+      "name": "punctum books",
+      "lang": "multi",
+      "version": 1,
+      "file": "sources/punctum-books.json",
+      "sha256": "f2f0089378af5b59fe5090efa7f300e0343750359b756cbfef7fc37c8dbf9d5d",
+      "site": "https://punctumbooks.com",
+      "icon": "📙",
+      "license": "Open-access books under Creative Commons licences (punctum books, an independent scholarly press)"
+    },
+    {
       "id": "unglue-it",
       "name": "Unglue.it",
       "lang": "multi",
@@ -89,6 +111,17 @@
       "site": "https://unglue.it",
       "icon": "📗",
       "license": "Free ebooks: Creative Commons, open access and public domain (run by the Free Ebook Foundation)"
+    },
+    {
+      "id": "wellcome-collection",
+      "name": "Wellcome Collection",
+      "lang": "multi",
+      "version": 1,
+      "file": "sources/wellcome-collection.json",
+      "sha256": "afe8073384af7e3cb92f6136e6429b76f7e74874336e9c5e40ce9284ef0fbb19",
+      "site": "https://wellcomecollection.org",
+      "icon": "⚕️",
+      "license": "Digitised books in the public domain or under Creative Commons licences (Wellcome Collection, London)"
     },
     {
       "id": "wikisource-ar",

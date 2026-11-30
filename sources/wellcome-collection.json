@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "id": "wellcome-collection",
+  "name": "Wellcome Collection",
+  "version": 1,
+  "lang": "multi",
+  "license": "Digitised books in the public domain or under Creative Commons licences (Wellcome Collection, London)",
+  "site": "https://wellcomecollection.org",
+  "icon": "⚕️",
+  "blurb": "Old books on medicine, the body, plants, food, health and the mind, from a London museum and library",
+  "hosts": [
+    "api.wellcomecollection.org",
+    "iiif.wellcomecollection.org",
+    "wellcomecollection.org"
+  ],
+  "type": "json",
+  "langFilter": {
+    "param": "&languages={v}",
+    "values": {
+      "en": "eng",
+      "fr": "fre",
+      "de": "ger",
+      "it": "ita",
+      "es": "spa",
+      "la": "lat",
+      "pt": "por",
+      "hi": "hin",
+      "ar": "ara"
+    }
+  },
+  "search": {
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&query={q}",
+    "list": "results",
+    "pager": {
+      "total": "totalResults",
+      "per": 24
+    },
+    "map": {
+      "id": "id",
+      "title": "title",
+      "authors": "contributors[].agent.label",
+      "cover": "thumbnail.url",
+      "summary": "description",
+      "tags": "subjects[].label",
+      "read": {
+        "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+      },
+      "formats": [
+        {
+          "format": "PDF",
+          "url": {
+            "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+          }
+        }
+      ]
+    }
+  },
+  "tagSearch": {
+    "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}&subjects.label={tag}"
+  },
+  "browse": [
+    {
+      "key": "all",
+      "label": "All books",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "medicine",
+      "label": "Medicine",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Medicine",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "anatomy",
+      "label": "Anatomy",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Anatomy",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "hygiene",
+      "label": "Health and hygiene",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Hygiene",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "botany",
+      "label": "Plants",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Botany",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "surgery",
+      "label": "Surgery",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Surgery",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "psychology",
+      "label": "The mind",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Psychology",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "pharmacy",
+      "label": "Medicines",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Pharmacy",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "food",
+      "label": "Food",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Food",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "alchemy",
+      "label": "Alchemy",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works?workType=a&availabilities=online&items.locations.license=pdm%2Ccc-0%2Ccc-by%2Ccc-by-nc%2Ccc-by-nc-nd%2Ccc-by-sa%2Ccc-by-nc-sa%2Ccc-by-nd&include=items,contributors,subjects,identifiers,languages&pageSize=24&page={page}{lang}&subjects.label=Alchemy",
+      "list": "results",
+      "pager": {
+        "total": "totalResults",
+        "per": 24
+      },
+      "map": {
+        "id": "id",
+        "title": "title",
+        "authors": "contributors[].agent.label",
+        "cover": "thumbnail.url",
+        "summary": "description",
+        "tags": "subjects[].label",
+        "read": {
+          "tpl": "{items[].locations[locationType.id=iiif-presentation].url}"
+        },
+        "formats": [
+          {
+            "format": "PDF",
+            "url": {
+              "tpl": "https://iiif.wellcomecollection.org/pdf/{identifiers[identifierType.id=sierra-system-number].value}"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

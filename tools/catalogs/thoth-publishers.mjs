@@ -1,25 +1,16 @@
 #!/usr/bin/env node
-// Builds catalogs/open-book-publishers.json: every published book of Open Book Publishers (open access, Creative
-// Commons), from Thoth, the open book-data service its books are listed in. The publisher's own file server is
-// behind a bot check that apps cannot pass, so each book is read from its copy on the Internet Archive (listed
-// in Thoth too): a PDF to keep, and its pages to read online.
-//   node tools/catalogs/open-book-publishers.mjs
+// Builds catalogs/<publisher>.json for open-access publishers that list their books in Thoth, the open book-data
+// service (every published book, Creative Commons). The publishers' own file servers can be behind bot checks that
+// apps cannot pass, so each book is read from its copy on the Internet Archive (listed in Thoth too): a PDF to keep,
+// and its pages to read online.
+//   node tools/catalogs/thoth-publishers.mjs
 import { writeFileSync, mkdirSync } from 'node:fs';
 
-const OUT = 'catalogs/open-book-publishers.json';
+const PUBLISHERS = [
+  { file: 'open-book-publishers', name: 'Open Book Publishers', site: 'https://www.openbookpublishers.com', thoth: '85fd969a-a16c-480b-b641-cb9adf979c3b' },
+  { file: 'punctum-books', name: 'punctum books', site: 'https://punctumbooks.com', thoth: '9c41b13c-cecc-4f6a-a151-be4682915ef5' },
+];
 const UA = 'Kitab-sources-catalog/1.0 (https://github.com/mrboora04/kitab-sources; builds a list of open-access books)';
-const OBP = '85fd969a-a16c-480b-b641-cb9adf979c3b';            // Open Book Publishers in Thoth
-
-const r = await fetch('https://api.thoth.pub/graphql', {
-  method: 'POST', headers: { 'Content-Type': 'application/json', 'User-Agent': UA }, signal: AbortSignal.timeout(120000),
-  body: JSON.stringify({ query: `{ works(publishers:["${OBP}"], workTypes:[MONOGRAPH, EDITED_BOOK, TEXTBOOK], limit:2000, order:{field:PUBLICATION_DATE, direction:DESC}) {
-    workId fullTitle workStatus shortAbstract longAbstract license publicationDate
-    contributions { fullName contributionType contributionOrdinal } languages { languageCode }
-    subjects { subjectType subjectCode subjectOrdinal } publications { publicationType locations { fullTextUrl } } } }` }),
-});
-if (!r.ok) throw new Error(`Thoth answered ${r.status}`);
-const data = await r.json();
-if (data.errors) throw new Error('Thoth: ' + JSON.stringify(data.errors).slice(0, 300));
 
 const LANG = { ENG: ['en', 'English'], FRE: ['fr', 'French'], GER: ['de', 'German'], ITA: ['it', 'Italian'], SPA: ['es', 'Spanish'], POR: ['pt', 'Portuguese'], LAT: ['la', 'Latin'], RUS: ['ru', 'Russian'] };
 // the book's first BISAC subject, in a few broad shelves
@@ -27,6 +18,18 @@ const TOPIC = { HIS: 'History', LIT: 'Literature', LCO: 'Literature', FIC: 'Lite
   SOC: 'Society', POL: 'Society', LAW: 'Society', BUS: 'Society', PSY: 'Society', SCI: 'Science', MAT: 'Science', NAT: 'Science', TEC: 'Science',
   COM: 'Science', MED: 'Science', ART: 'Arts', MUS: 'Arts', PER: 'Arts', PHO: 'Arts', ARC: 'Arts', EDU: 'Education', LAN: 'Languages',
   FOR: 'Languages', REL: 'Religion', BIO: 'History', TRV: 'Society' };
+
+async function build(pub) {
+const r = await fetch('https://api.thoth.pub/graphql', {
+  method: 'POST', headers: { 'Content-Type': 'application/json', 'User-Agent': UA }, signal: AbortSignal.timeout(120000),
+  body: JSON.stringify({ query: `{ works(publishers:["${pub.thoth}"], workTypes:[MONOGRAPH, EDITED_BOOK, TEXTBOOK], limit:2000, order:{field:PUBLICATION_DATE, direction:DESC}) {
+    workId fullTitle workStatus shortAbstract longAbstract license publicationDate
+    contributions { fullName contributionType contributionOrdinal } languages { languageCode }
+    subjects { subjectType subjectCode subjectOrdinal } publications { publicationType locations { fullTextUrl } } } }` }),
+});
+if (!r.ok) throw new Error(`Thoth answered ${r.status}`);
+const data = await r.json();
+if (data.errors) throw new Error('Thoth: ' + JSON.stringify(data.errors).slice(0, 300));
 
 const books = [];
 for (const w of data.data.works) {
@@ -55,6 +58,12 @@ for (const w of data.data.works) {
 const counts = {};
 for (const b of books) counts[b.topic] = (counts[b.topic] || 0) + 1;
 mkdirSync('catalogs', { recursive: true });
-writeFileSync(OUT, JSON.stringify({ schema: 1, name: 'Open Book Publishers', site: 'https://www.openbookpublishers.com', license: 'Creative Commons (open access)',
+writeFileSync(`catalogs/${pub.file}.json`, JSON.stringify({ schema: 1, name: pub.name, site: pub.site, license: 'Creative Commons (open access)',
   updated: new Date().toISOString(), count: books.length, topics: counts, books }) + '\n');
-console.log(`open-book-publishers: ${books.length} books; ${Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(', ')}`);
+console.log(`${pub.file}: ${books.length} books; ${Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(', ')}`);
+}
+
+// one publisher failing does not stop the others (yesterday's list stays)
+let failed = 0;
+for (const pub of PUBLISHERS) { try { await build(pub); } catch (e) { failed++; console.error(`${pub.file}: ${e.message}`); } }
+if (failed) process.exitCode = 1;

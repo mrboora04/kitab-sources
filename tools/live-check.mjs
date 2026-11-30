@@ -56,9 +56,13 @@ function gutenbergMirror(url) {
 }
 
 /** Downloads only the start of a book file: is it there, and is it a book? */
-async function probeDownload(url, mirrored) {
-  const res = await fetch(url, { headers: { 'User-Agent': UA, Range: 'bytes=0-2047' }, redirect: 'follow', signal: AbortSignal.timeout(60000) });
-  const buf = Buffer.from(await res.arrayBuffer());
+async function probeDownload(url, mirrored, whole) {
+  let res = await fetch(url, { headers: whole ? { 'User-Agent': UA } : { 'User-Agent': UA, Range: 'bytes=0-2047' }, redirect: 'follow', signal: AbortSignal.timeout(60000) });
+  // some servers refuse a part of a file (Kitab downloads whole files): ask for all of it, and read only the start
+  if (!whole && (res.status === 403 || res.status === 416)) { try { await res.body?.cancel(); } catch {} return probeDownload(url, mirrored, true); }
+  let buf;
+  if (whole && res.body) { const rd = res.body.getReader(); const { value } = await rd.read(); try { await rd.cancel(); } catch {} buf = Buffer.from(value || []); }
+  else buf = Buffer.from(await res.arrayBuffer());
   if ((res.status >= 500 || res.status === 429) && !mirrored && gutenbergMirror(res.url)) return (await probeDownload(gutenbergMirror(res.url), true)) + ' (from the Gutenberg mirror)';
   if (res.status !== 200 && res.status !== 206) throw new Error(`the book file answered ${res.status}`);
   const head = buf.subarray(0, 5).toString('latin1');

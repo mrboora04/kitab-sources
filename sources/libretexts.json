@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "libretexts",
+  "name": "LibreTexts",
+  "version": 1,
+  "lang": "multi",
+  "license": "Open textbooks under Creative Commons licences or in the public domain (LibreTexts, a US non-profit)",
+  "site": "https://libretexts.org",
+  "icon": "🧪",
+  "blurb": "Thousands of free college textbooks: maths, sciences, humanities, business, medicine",
+  "hosts": [
+    "raw.githubusercontent.com",
+    "downloads.libretexts.org",
+    "storage.downloads.libretexts.org",
+    "*.libretexts.org"
+  ],
+  "type": "catalog",
+  "catalog": "https://raw.githubusercontent.com/mrboora04/kitab-sources/main/catalogs/libretexts.json",
+  "langFilter": {
+    "values": {
+      "en": "en",
+      "es": "es"
+    }
+  },
+  "browse": [
+    {
+      "key": "new",
+      "label": "Newest",
+      "sort": "added"
+    },
+    {
+      "key": "mathematics",
+      "label": "Mathematics",
+      "where": {
+        "topic": "Mathematics"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "chemistry",
+      "label": "Chemistry",
+      "where": {
+        "topic": "Chemistry"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "biology",
+      "label": "Biology",
+      "where": {
+        "topic": "Biology"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "physics",
+      "label": "Physics",
+      "where": {
+        "topic": "Physics"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "humanities",
+      "label": "Humanities",
+      "where": {
+        "topic": "Humanities"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "social-sciences",
+      "label": "Social sciences",
+      "where": {
+        "topic": "Social sciences"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "business",
+      "label": "Business",
+      "where": {
+        "topic": "Business"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "medicine",
+      "label": "Medicine",
+      "where": {
+        "topic": "Medicine"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "engineering",
+      "label": "Engineering",
+      "where": {
+        "topic": "Engineering"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "statistics",
+      "label": "Statistics",
+      "where": {
+        "topic": "Statistics"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "earth-sciences",
+      "label": "Earth sciences",
+      "where": {
+        "topic": "Earth sciences"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "trades",
+      "label": "Trades",
+      "where": {
+        "topic": "Trades"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "espanol",
+      "label": "Español",
+      "where": {
+        "topic": "Español"
+      },
+      "sort": "added"
+    }
+  ]
+}
