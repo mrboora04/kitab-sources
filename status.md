@@ -5,6 +5,7 @@
 | The Anarchist Library (`anarchist-library`) | skipped | – | – | – | – |
 | Digital Library of India (`digital-library-india`) | ✅ working | 6/6 | ✓ | ✓ | ✓ 976 pages |
 | Free Scanned Books (`internet-archive`) | ✅ working | 2/2 | ✓ | ✓ | ✓ 16 pages |
+| Open Book Publishers (`open-book-publishers`) | ✅ working | 10/10 | – | ✓ | ✓ 244 pages |
 | Open Library (`open-library`) | ✅ working | 7/7 | ✓ | ✓ | ✓ 572 pages |
 | OpenStax Textbooks (`openstax`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Unglue.it (`unglue-it`) | skipped | – | – | – | – |
