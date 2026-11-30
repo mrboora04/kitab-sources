@@ -47,6 +47,17 @@
       "license": "Free to read scans (Internet Archive)"
     },
     {
+      "id": "open-book-publishers",
+      "name": "Open Book Publishers",
+      "lang": "multi",
+      "version": 1,
+      "file": "sources/open-book-publishers.json",
+      "sha256": "e5ebfb30a2b9e6e8fdcc25ee16894cdbd01f6fd01892523f885b592a254c3eaf",
+      "site": "https://www.openbookpublishers.com",
+      "icon": "📘",
+      "license": "Open-access academic books under Creative Commons licences (Open Book Publishers, Cambridge)"
+    },
+    {
       "id": "open-library",
       "name": "Open Library",
       "lang": "multi",

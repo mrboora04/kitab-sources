@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "open-book-publishers",
+  "name": "Open Book Publishers",
+  "version": 1,
+  "lang": "multi",
+  "license": "Open-access academic books under Creative Commons licences (Open Book Publishers, Cambridge)",
+  "site": "https://www.openbookpublishers.com",
+  "icon": "📘",
+  "blurb": "Free academic books from a Cambridge open-access publisher: literature, history, philosophy, science",
+  "hosts": [
+    "raw.githubusercontent.com",
+    "archive.org",
+    "iiif.archive.org",
+    "www.openbookpublishers.com"
+  ],
+  "type": "catalog",
+  "catalog": "https://raw.githubusercontent.com/mrboora04/kitab-sources/main/catalogs/open-book-publishers.json",
+  "langFilter": {
+    "values": {
+      "en": "en",
+      "fr": "fr",
+      "de": "de",
+      "it": "it",
+      "la": "la"
+    }
+  },
+  "browse": [
+    {
+      "key": "new",
+      "label": "Newest",
+      "sort": "added"
+    },
+    {
+      "key": "literature",
+      "label": "Literature",
+      "where": {
+        "topic": "Literature"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "history",
+      "label": "History",
+      "where": {
+        "topic": "History"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "philosophy",
+      "label": "Philosophy",
+      "where": {
+        "topic": "Philosophy"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "society",
+      "label": "Society",
+      "where": {
+        "topic": "Society"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "science",
+      "label": "Science",
+      "where": {
+        "topic": "Science"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "arts",
+      "label": "Arts",
+      "where": {
+        "topic": "Arts"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "education",
+      "label": "Education",
+      "where": {
+        "topic": "Education"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "languages",
+      "label": "Languages",
+      "where": {
+        "topic": "Languages"
+      },
+      "sort": "added"
+    },
+    {
+      "key": "religion",
+      "label": "Religion",
+      "where": {
+        "topic": "Religion"
+      },
+      "sort": "added"
+    }
+  ]
+}
