@@ -5,10 +5,13 @@
 | The Anarchist Library (`anarchist-library`) | skipped | – | – | – | – |
 | Digital Library of India (`digital-library-india`) | ✅ working | 6/6 | ✓ | ✓ | ✓ 976 pages |
 | Free Scanned Books (`internet-archive`) | ✅ working | 2/2 | ✓ | ✓ | ✓ 16 pages |
+| LibreTexts (`libretexts`) | ✅ working | 14/14 | – | ✓ | – |
 | Open Book Publishers (`open-book-publishers`) | ✅ working | 10/10 | – | ✓ | ✓ 244 pages |
 | Open Library (`open-library`) | ✅ working | 7/7 | ✓ | ✓ | ✓ 572 pages |
 | OpenStax Textbooks (`openstax`) | ✅ working | 3/3 | ✓ | ✓ | – |
+| punctum books (`punctum-books`) | ✅ working | 9/9 | – | ✓ | ✓ 145 pages |
 | Unglue.it (`unglue-it`) | skipped | – | – | – | – |
+| Wellcome Collection (`wellcome-collection`) | ✅ working | 10/10 | ✓ | ✓ | ✓ 122 pages |
 | ويكي مصدر · Wikisource (Arabic) (`wikisource-ar`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | উইকিসংকলন · Wikisource (Bengali) (`wikisource-bn`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Wikisource (Deutsch) (`wikisource-de`) | ✅ working | 4/4 | ✓ | ✓ | – |
@@ -22,7 +25,7 @@
 | Wikiźródła · Wikisource (Polski) (`wikisource-pl`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Wikisource (Português) (`wikisource-pt`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Русский) (`wikisource-ru`) | ✅ working | 4/4 | ✓ | ✓ | – |
-| विकिस्रोतः · Wikisource (Sanskrit) (`wikisource-sa`) | ⚠️ partly | 3/3 | ✗ no results for "उपनिषद्" | ✓ | – |
+| विकिस्रोतः · Wikisource (Sanskrit) (`wikisource-sa`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | விக்கிமூலம் · Wikisource (Tamil) (`wikisource-ta`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | వికీసోర్స్ · Wikisource (Telugu) (`wikisource-te`) | ✅ working | 2/2 | ✓ | ✓ | – |
 | Вікіджерела · Wikisource (Ukrainian) (`wikisource-uk`) | ✅ working | 3/3 | ✓ | ✓ | – |
