@@ -22,7 +22,7 @@
 | Wikiźródła · Wikisource (Polski) (`wikisource-pl`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Wikisource (Português) (`wikisource-pt`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Русский) (`wikisource-ru`) | ✅ working | 4/4 | ✓ | ✓ | – |
-| विकिस्रोतः · Wikisource (Sanskrit) (`wikisource-sa`) | ✅ working | 3/3 | ✓ | ✓ | – |
+| विकिस्रोतः · Wikisource (Sanskrit) (`wikisource-sa`) | ⚠️ partly | 3/3 | ✗ no results for "उपनिषद्" | ✓ | – |
 | விக்கிமூலம் · Wikisource (Tamil) (`wikisource-ta`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | వికీసోర్స్ · Wikisource (Telugu) (`wikisource-te`) | ✅ working | 2/2 | ✓ | ✓ | – |
 | Вікіджерела · Wikisource (Ukrainian) (`wikisource-uk`) | ✅ working | 3/3 | ✓ | ✓ | – |
