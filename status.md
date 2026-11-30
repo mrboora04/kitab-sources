@@ -10,8 +10,8 @@
 | Wikisource (Deutsch) (`wikisource-de`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Español) (`wikisource-es`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Français) (`wikisource-fr`) | ✅ working | 4/4 | ✓ | ✓ | – |
-| विकिस्रोत · Wikisource (Hindi) (`wikisource-hi`) | ⚠️ partly | 3/4 | ✓ | ✓ | – |
-| Wikisource (Italiano) (`wikisource-it`) | ⚠️ partly | 3/4 | ✓ | ✓ | – |
+| विकिस्रोत · Wikisource (Hindi) (`wikisource-hi`) | ✅ working | 4/4 | ✓ | ✓ | – |
+| Wikisource (Italiano) (`wikisource-it`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Português) (`wikisource-pt`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Русский) (`wikisource-ru`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (`wikisource`) | ✅ working | 4/4 | ✓ | ✓ | – |
