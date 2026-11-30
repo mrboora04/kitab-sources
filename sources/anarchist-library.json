@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "anarchist-library",
+  "name": "The Anarchist Library",
+  "version": 1,
+  "lang": "en",
+  "license": "Anti-copyright texts: free to read, copy and share",
+  "site": "https://theanarchistlibrary.org",
+  "icon": "🏴",
+  "blurb": "Thousands of texts on anarchism, history, ecology and politics, with an EPUB for each",
+  "hosts": [
+    "theanarchistlibrary.org"
+  ],
+  "type": "opds",
+  "start": "https://theanarchistlibrary.org/opds/new",
+  "search": "https://theanarchistlibrary.org/opds/search?query={searchTerms}",
+  "browse": [
+    {
+      "label": "New",
+      "url": "https://theanarchistlibrary.org/opds/new"
+    },
+    {
+      "label": "A–Z",
+      "url": "https://theanarchistlibrary.org/opds/titles"
+    },
+    {
+      "label": "History",
+      "url": "https://theanarchistlibrary.org/opds/category/topic/history"
+    },
+    {
+      "label": "Fiction",
+      "url": "https://theanarchistlibrary.org/opds/category/topic/fiction"
+    },
+    {
+      "label": "Poetry",
+      "url": "https://theanarchistlibrary.org/opds/category/topic/poetry"
+    },
+    {
+      "label": "Philosophy",
+      "url": "https://theanarchistlibrary.org/opds/category/topic/philosophy"
+    },
+    {
+      "label": "Ecology",
+      "url": "https://theanarchistlibrary.org/opds/category/topic/ecology"
+    },
+    {
+      "label": "Feminism",
+      "url": "https://theanarchistlibrary.org/opds/category/topic/feminism"
+    },
+    {
+      "label": "Education",
+      "url": "https://theanarchistlibrary.org/opds/category/topic/education"
+    },
+    {
+      "label": "Biography",
+      "url": "https://theanarchistlibrary.org/opds/category/topic/biography"
+    }
+  ]
+}

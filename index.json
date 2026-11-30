@@ -14,6 +14,17 @@
       "license": "Openly licensed picture storybooks for children (CC BY 4.0)"
     },
     {
+      "id": "anarchist-library",
+      "name": "The Anarchist Library",
+      "lang": "en",
+      "version": 1,
+      "file": "sources/anarchist-library.json",
+      "sha256": "d6dce72e106b48e2f8a7a68df4b1762275563d09173c27afa50143fdb8d5a88c",
+      "site": "https://theanarchistlibrary.org",
+      "icon": "🏴",
+      "license": "Anti-copyright texts: free to read, copy and share"
+    },
+    {
       "id": "digital-library-india",
       "name": "Digital Library of India",
       "lang": "multi",
