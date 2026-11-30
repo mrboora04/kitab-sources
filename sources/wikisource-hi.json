@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "wikisource-hi",
+  "name": "विकिस्रोत · Wikisource (Hindi)",
+  "version": 1,
+  "lang": "hi",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://hi.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "hi.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://hi.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=hi&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "kahani",
+      "label": "कहानियाँ · Stories",
+      "url": "https://hi.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A5%80"
+    },
+    {
+      "key": "kavita",
+      "label": "कविताएँ · Poems",
+      "url": "https://hi.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A4%95%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%BE"
+    },
+    {
+      "key": "upanyas",
+      "label": "उपन्यास · Novels",
+      "url": "https://hi.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A4%89%E0%A4%AA%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8"
+    },
+    {
+      "key": "natak",
+      "label": "नाटक · Plays",
+      "url": "https://hi.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A4%A8%E0%A4%BE%E0%A4%9F%E0%A4%95"
+    }
+  ]
+}

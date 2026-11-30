@@ -14,6 +14,17 @@
       "license": "Openly licensed picture storybooks for children (CC BY 4.0)"
     },
     {
+      "id": "digital-library-india",
+      "name": "Digital Library of India",
+      "lang": "multi",
+      "version": 1,
+      "file": "sources/digital-library-india.json",
+      "sha256": "5c0e6e884276be09ba595a0ad58cba3c1fe78239614877be359d5e8081c98908",
+      "site": "https://archive.org/details/digitallibraryindia",
+      "icon": "🪷",
+      "license": "Free to read scans of books published before 1930 (Digital Library of India, on the Internet Archive)"
+    },
+    {
       "id": "internet-archive",
       "name": "Free Scanned Books",
       "lang": "multi",
@@ -87,6 +98,17 @@
       "file": "sources/wikisource-fr.json",
       "sha256": "e14b551b2a95edfe2cd14dbdc3911cce209f62d50a29b52358b55d17bb0d32e8",
       "site": "https://fr.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-hi",
+      "name": "विकिस्रोत · Wikisource (Hindi)",
+      "lang": "hi",
+      "version": 1,
+      "file": "sources/wikisource-hi.json",
+      "sha256": "e30d2c6620a063e3071e6607991311f5fa290b2448f1943ff8d749e9f15c23f9",
+      "site": "https://hi.wikisource.org",
       "icon": "📜",
       "license": "Public domain and freely licensed texts"
     },

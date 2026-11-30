@@ -21,6 +21,8 @@ const APP_JS = process.env.KITAB_SOURCES_JS || 'https://raw.githubusercontent.co
 const UA = 'Kitab-sources-check/1.0 (https://github.com/mrboora04/kitab-sources; daily check of free book sources)';
 const only = process.argv[2] || '';
 const QUERY = 'history';
+// a word that is in the titles of books in each language (a source may only match titles)
+const QUERIES = { de: 'Geschichte', es: 'historia', fr: 'histoire', it: 'storia', pt: 'história', ru: 'история', hi: 'इतिहास' };
 
 /* ---------- the app's network call, done with fetch ---------- */
 async function fetchText(url) {
@@ -101,10 +103,11 @@ async function checkSource(def) {
     await pause(400);
   }
   if (def.search) {
+    const q = def.checkQuery || QUERIES[def.lang] || QUERY;
     out.search = await timed(async () => {
-      const f = await Sources.load(`ext:${def.id}?op=search&q=${QUERY}&page=1`);
+      const f = await Sources.load(`ext:${def.id}?op=search&q=${encodeURIComponent(q)}&page=1`);
       const n = f.entries.filter((e) => e.title).length;
-      if (!n) throw new Error(`no results for "${QUERY}"`);
+      if (!n) throw new Error(`no results for "${q}"`);
       if (samples.length < 3) samples.push(...f.entries.filter((e) => e.title).slice(0, 3 - samples.length));
       return { count: n };
     });
