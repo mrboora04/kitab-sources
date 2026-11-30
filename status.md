@@ -7,11 +7,22 @@
 | Open Library (`open-library`) | ✅ working | 7/7 | ✓ | ✓ | ✓ 572 pages |
 | OpenStax Textbooks (`openstax`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Unglue.it (`unglue-it`) | skipped | – | – | – | – |
+| ويكي مصدر · Wikisource (Arabic) (`wikisource-ar`) | ✅ working | 3/3 | ✓ | ✓ | – |
+| উইকিসংকলন · Wikisource (Bengali) (`wikisource-bn`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Wikisource (Deutsch) (`wikisource-de`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Español) (`wikisource-es`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Français) (`wikisource-fr`) | ✅ working | 4/4 | ✓ | ✓ | – |
+| ויקיטקסט · Wikisource (Hebrew) (`wikisource-he`) | ✅ working | 2/2 | ✓ | ✓ | – |
 | विकिस्रोत · Wikisource (Hindi) (`wikisource-hi`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Italiano) (`wikisource-it`) | ✅ working | 4/4 | ✓ | ✓ | – |
+| 위키문헌 · Wikisource (Korean) (`wikisource-ko`) | ✅ working | 2/2 | ✓ | ✓ | – |
+| ਵਿਕੀਸਰੋਤ · Wikisource (Punjabi) (`wikisource-pa`) | ✅ working | 2/2 | ✓ | ✓ | – |
+| Wikiźródła · Wikisource (Polski) (`wikisource-pl`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Wikisource (Português) (`wikisource-pt`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Русский) (`wikisource-ru`) | ✅ working | 4/4 | ✓ | ✓ | – |
+| विकिस्रोतः · Wikisource (Sanskrit) (`wikisource-sa`) | ✅ working | 3/3 | ✓ | ✓ | – |
+| விக்கிமூலம் · Wikisource (Tamil) (`wikisource-ta`) | ✅ working | 3/3 | ✓ | ✓ | – |
+| వికీసోర్స్ · Wikisource (Telugu) (`wikisource-te`) | ✅ working | 2/2 | ✓ | ✓ | – |
+| Вікіджерела · Wikisource (Ukrainian) (`wikisource-uk`) | ✅ working | 3/3 | ✓ | ✓ | – |
+| 维基文库 · Wikisource (Chinese) (`wikisource-zh`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Wikisource (`wikisource`) | ✅ working | 4/4 | ✓ | ✓ | – |
