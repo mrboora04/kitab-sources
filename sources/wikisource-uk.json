@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "wikisource-uk",
+  "name": "Вікіджерела · Wikisource (Ukrainian)",
+  "version": 1,
+  "lang": "uk",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://uk.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "uk.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://uk.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=uk&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "opovidannia",
+      "label": "Оповідання · Stories",
+      "url": "https://uk.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%D0%BE%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F"
+    },
+    {
+      "key": "virshi",
+      "label": "Вірші · Poems",
+      "url": "https://uk.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%D0%B2%D1%96%D1%80%D1%88"
+    },
+    {
+      "key": "povist",
+      "label": "Повісті · Novellas",
+      "url": "https://uk.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%D0%BF%D0%BE%D0%B2%D1%96%D1%81%D1%82%D1%8C"
+    }
+  ]
+}

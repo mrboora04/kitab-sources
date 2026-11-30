@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "wikisource-sa",
+  "name": "विकिस्रोतः · Wikisource (Sanskrit)",
+  "version": 1,
+  "lang": "sa",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://sa.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "sa.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://sa.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=sa&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "upanishad",
+      "label": "उपनिषद् · Upanishads",
+      "url": "https://sa.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A4%89%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D"
+    },
+    {
+      "key": "purana",
+      "label": "पुराण · Puranas",
+      "url": "https://sa.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3"
+    },
+    {
+      "key": "kavya",
+      "label": "काव्य · Poetry",
+      "url": "https://sa.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A5%8D%E0%A4%AF"
+    }
+  ]
+}

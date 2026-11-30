@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "wikisource-te",
+  "name": "వికీసోర్స్ · Wikisource (Telugu)",
+  "version": 1,
+  "lang": "te",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://te.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "te.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://te.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=te&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "katha",
+      "label": "కథ · Stories",
+      "url": "https://te.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%B0%95%E0%B0%A5"
+    },
+    {
+      "key": "kavita",
+      "label": "కవిత · Poems",
+      "url": "https://te.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%B0%95%E0%B0%B5%E0%B0%BF%E0%B0%A4"
+    }
+  ]
+}

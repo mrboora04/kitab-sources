@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "wikisource-ar",
+  "name": "ويكي مصدر · Wikisource (Arabic)",
+  "version": 1,
+  "lang": "ar",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://ar.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "ar.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://ar.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=ar&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "riwaya",
+      "label": "رواية · Novels",
+      "url": "https://ar.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%D8%B1%D9%88%D8%A7%D9%8A%D8%A9"
+    },
+    {
+      "key": "shir",
+      "label": "شعر · Poems",
+      "url": "https://ar.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%D8%B4%D8%B9%D8%B1"
+    },
+    {
+      "key": "qissa",
+      "label": "قصة · Stories",
+      "url": "https://ar.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%D9%82%D8%B5%D8%A9"
+    }
+  ]
+}

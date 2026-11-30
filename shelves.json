@@ -153,6 +153,122 @@
               "list": "classics"
             }
           ]
+        },
+        "bn": {
+          "mix": [
+            {
+              "source": "digital-library-india",
+              "list": "bengali"
+            },
+            {
+              "source": "wikisource-bn",
+              "list": "golpo"
+            },
+            {
+              "source": "wikisource-bn",
+              "list": "kobita"
+            }
+          ]
+        },
+        "pa": {
+          "mix": [
+            {
+              "source": "wikisource-pa",
+              "list": "kahani"
+            },
+            {
+              "source": "wikisource-pa",
+              "list": "kavita"
+            }
+          ]
+        },
+        "sa": {
+          "mix": [
+            {
+              "source": "digital-library-india",
+              "list": "sanskrit"
+            },
+            {
+              "source": "wikisource-sa",
+              "list": "upanishad"
+            },
+            {
+              "source": "wikisource-sa",
+              "list": "purana"
+            }
+          ]
+        },
+        "ta": {
+          "mix": [
+            {
+              "source": "wikisource-ta",
+              "list": "kathai"
+            },
+            {
+              "source": "wikisource-ta",
+              "list": "kavithai"
+            }
+          ]
+        },
+        "te": {
+          "mix": [
+            {
+              "source": "wikisource-te",
+              "list": "katha"
+            },
+            {
+              "source": "wikisource-te",
+              "list": "kavita"
+            }
+          ]
+        },
+        "pl": {
+          "mix": [
+            {
+              "source": "wikisource-pl",
+              "list": "powiesci"
+            },
+            {
+              "source": "wikisource-pl",
+              "list": "wiersze"
+            }
+          ]
+        },
+        "he": {
+          "mix": [
+            {
+              "source": "wikisource-he",
+              "list": "sipur"
+            },
+            {
+              "source": "wikisource-he",
+              "list": "shirim"
+            }
+          ]
+        },
+        "uk": {
+          "mix": [
+            {
+              "source": "wikisource-uk",
+              "list": "opovidannia"
+            },
+            {
+              "source": "wikisource-uk",
+              "list": "virshi"
+            }
+          ]
+        },
+        "ko": {
+          "mix": [
+            {
+              "source": "wikisource-ko",
+              "list": "soseol"
+            },
+            {
+              "source": "wikisource-ko",
+              "list": "si"
+            }
+          ]
         }
       }
     },

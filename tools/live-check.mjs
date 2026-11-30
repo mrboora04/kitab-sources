@@ -22,7 +22,7 @@ const UA = 'Kitab-sources-check/1.0 (https://github.com/mrboora04/kitab-sources;
 const only = process.argv[2] || '';
 const QUERY = 'history';
 // a word that is in the titles of books in each language (a source may only match titles)
-const QUERIES = { de: 'Geschichte', es: 'historia', fr: 'histoire', it: 'storia', pt: 'história', ru: 'история', hi: 'इतिहास' };
+const QUERIES = { de: 'Geschichte', es: 'historia', fr: 'histoire', it: 'storia', pt: 'história', ru: 'история', hi: 'इतिहास', bn: 'ইতিহাস', pa: 'ਇਤਿਹਾਸ', sa: 'उपनिषद्', ta: 'வரலாறு', te: 'చరిత్ర', pl: 'historia', zh: '史記', ar: 'تاريخ', he: 'היסטוריה', uk: 'історія', ko: '역사' };
 
 /* ---------- the app's network call, done with fetch ---------- */
 async function fetchText(url) {

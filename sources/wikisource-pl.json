@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "wikisource-pl",
+  "name": "Wikiźródła · Wikisource (Polski)",
+  "version": 1,
+  "lang": "pl",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://pl.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "pl.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://pl.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=pl&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "powiesci",
+      "label": "Powieści",
+      "url": "https://pl.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=powie%C5%9B%C4%87"
+    },
+    {
+      "key": "wiersze",
+      "label": "Wiersze",
+      "url": "https://pl.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=wiersz"
+    },
+    {
+      "key": "basnie",
+      "label": "Baśnie",
+      "url": "https://pl.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=ba%C5%9B%C5%84"
+    }
+  ]
+}

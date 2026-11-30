@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "wikisource-ta",
+  "name": "விக்கிமூலம் · Wikisource (Tamil)",
+  "version": 1,
+  "lang": "ta",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://ta.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "ta.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://ta.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=ta&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "kathai",
+      "label": "கதை · Stories",
+      "url": "https://ta.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%AE%95%E0%AE%A4%E0%AF%88"
+    },
+    {
+      "key": "kavithai",
+      "label": "கவிதை · Poems",
+      "url": "https://ta.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%AE%95%E0%AE%B5%E0%AE%BF%E0%AE%A4%E0%AF%88"
+    },
+    {
+      "key": "novel",
+      "label": "நாவல் · Novels",
+      "url": "https://ta.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%AE%A8%E0%AE%BE%E0%AE%B5%E0%AE%B2%E0%AF%8D"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "wikisource-pa",
+  "name": "ਵਿਕੀਸਰੋਤ · Wikisource (Punjabi)",
+  "version": 1,
+  "lang": "pa",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://pa.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "pa.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://pa.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=pa&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "kahani",
+      "label": "ਕਹਾਣੀ · Stories",
+      "url": "https://pa.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A8%95%E0%A8%B9%E0%A8%BE%E0%A8%A3%E0%A9%80"
+    },
+    {
+      "key": "kavita",
+      "label": "ਕਵਿਤਾ · Poems",
+      "url": "https://pa.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A8%95%E0%A8%B5%E0%A8%BF%E0%A8%A4%E0%A8%BE"
+    }
+  ]
+}

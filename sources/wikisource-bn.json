@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "wikisource-bn",
+  "name": "উইকিসংকলন · Wikisource (Bengali)",
+  "version": 1,
+  "lang": "bn",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://bn.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "bn.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://bn.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=bn&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "golpo",
+      "label": "গল্প · Stories",
+      "url": "https://bn.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A6%97%E0%A6%B2%E0%A7%8D%E0%A6%AA"
+    },
+    {
+      "key": "kobita",
+      "label": "কবিতা · Poems",
+      "url": "https://bn.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE"
+    },
+    {
+      "key": "uponyas",
+      "label": "উপন্যাস · Novels",
+      "url": "https://bn.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E0%A6%89%E0%A6%AA%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8"
+    }
+  ]
+}

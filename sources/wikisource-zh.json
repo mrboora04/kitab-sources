@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "wikisource-zh",
+  "name": "维基文库 · Wikisource (Chinese)",
+  "version": 1,
+  "lang": "zh",
+  "license": "Public domain and freely licensed texts",
+  "site": "https://zh.wikisource.org",
+  "icon": "📜",
+  "hosts": [
+    "zh.wikisource.org",
+    "ws-export.wmcloud.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://zh.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "EPUB",
+          "url": {
+            "tpl": "https://ws-export.wmcloud.org/?format=epub&lang=zh&page={title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "xiaoshuo",
+      "label": "小說 · Novels",
+      "url": "https://zh.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E5%B0%8F%E8%AA%AA"
+    },
+    {
+      "key": "shi",
+      "label": "詩 · Poems",
+      "url": "https://zh.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E8%A9%A9"
+    },
+    {
+      "key": "shiji",
+      "label": "史 · History",
+      "url": "https://zh.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=%E5%8F%B2"
+    }
+  ]
+}

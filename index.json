@@ -69,6 +69,28 @@
       "license": "Free ebooks: Creative Commons, open access and public domain (run by the Free Ebook Foundation)"
     },
     {
+      "id": "wikisource-ar",
+      "name": "ويكي مصدر · Wikisource (Arabic)",
+      "lang": "ar",
+      "version": 1,
+      "file": "sources/wikisource-ar.json",
+      "sha256": "ec150a0ad57cdaaf1abf51bf8dae5b057be7e82a2ff64956654a6c862e2da085",
+      "site": "https://ar.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-bn",
+      "name": "উইকিসংকলন · Wikisource (Bengali)",
+      "lang": "bn",
+      "version": 1,
+      "file": "sources/wikisource-bn.json",
+      "sha256": "30f5a8ba81ef8c7b1c32ff9cb0af6f28ee039f2ad941e42f17498dadc5c782d9",
+      "site": "https://bn.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
       "id": "wikisource-de",
       "name": "Wikisource (Deutsch)",
       "lang": "de",
@@ -102,6 +124,17 @@
       "license": "Public domain and freely licensed texts"
     },
     {
+      "id": "wikisource-he",
+      "name": "ויקיטקסט · Wikisource (Hebrew)",
+      "lang": "he",
+      "version": 1,
+      "file": "sources/wikisource-he.json",
+      "sha256": "3b28e5063c9be9a1f8cf077350b85b720b947ef7c191f9beb3557d1841a562d5",
+      "site": "https://he.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
       "id": "wikisource-hi",
       "name": "विकिस्रोत · Wikisource (Hindi)",
       "lang": "hi",
@@ -124,6 +157,39 @@
       "license": "Public domain and freely licensed texts"
     },
     {
+      "id": "wikisource-ko",
+      "name": "위키문헌 · Wikisource (Korean)",
+      "lang": "ko",
+      "version": 1,
+      "file": "sources/wikisource-ko.json",
+      "sha256": "6c2e3da8dc9b361d94701b647f8d980afdf440adcd543d3816f69d7e3e641fe1",
+      "site": "https://ko.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-pa",
+      "name": "ਵਿਕੀਸਰੋਤ · Wikisource (Punjabi)",
+      "lang": "pa",
+      "version": 1,
+      "file": "sources/wikisource-pa.json",
+      "sha256": "865b6e5a55c7881817bc527078b626791696c80d712c42b2e4974cf3e811311a",
+      "site": "https://pa.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-pl",
+      "name": "Wikiźródła · Wikisource (Polski)",
+      "lang": "pl",
+      "version": 1,
+      "file": "sources/wikisource-pl.json",
+      "sha256": "d5f2f32e30808ab158bde4b10c68f3631fee3930df2ccb09ed06d010f8d09d75",
+      "site": "https://pl.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
       "id": "wikisource-pt",
       "name": "Wikisource (Português)",
       "lang": "pt",
@@ -142,6 +208,61 @@
       "file": "sources/wikisource-ru.json",
       "sha256": "826c8b4479bed1a780d3b1059bb8b0351f516aba523acc838da2c6e0d71c64b4",
       "site": "https://ru.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-sa",
+      "name": "विकिस्रोतः · Wikisource (Sanskrit)",
+      "lang": "sa",
+      "version": 1,
+      "file": "sources/wikisource-sa.json",
+      "sha256": "11c09de463dada540060b2afa750972f10b9c7bc328a9ccb0d36d87b18364a18",
+      "site": "https://sa.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-ta",
+      "name": "விக்கிமூலம் · Wikisource (Tamil)",
+      "lang": "ta",
+      "version": 1,
+      "file": "sources/wikisource-ta.json",
+      "sha256": "75c612037d20274128fac9570a3c9660c709d2f073e05357e6c0775780c656ef",
+      "site": "https://ta.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-te",
+      "name": "వికీసోర్స్ · Wikisource (Telugu)",
+      "lang": "te",
+      "version": 1,
+      "file": "sources/wikisource-te.json",
+      "sha256": "960576b4e4f018deadc987e927bee9ceb4e99c7c7bc86abb554bad92c243a900",
+      "site": "https://te.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-uk",
+      "name": "Вікіджерела · Wikisource (Ukrainian)",
+      "lang": "uk",
+      "version": 1,
+      "file": "sources/wikisource-uk.json",
+      "sha256": "3c5d2eb44aec59547410afa609af2a12196206e9337083af4a4b9cd995338fce",
+      "site": "https://uk.wikisource.org",
+      "icon": "📜",
+      "license": "Public domain and freely licensed texts"
+    },
+    {
+      "id": "wikisource-zh",
+      "name": "维基文库 · Wikisource (Chinese)",
+      "lang": "zh",
+      "version": 1,
+      "file": "sources/wikisource-zh.json",
+      "sha256": "644410efeac2e3cf83cc1c697f80a6b85e74ec0852563cde2ae5672e77740678",
+      "site": "https://zh.wikisource.org",
       "icon": "📜",
       "license": "Public domain and freely licensed texts"
     },
