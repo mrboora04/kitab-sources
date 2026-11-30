@@ -47,6 +47,17 @@
       "license": "Free, openly licensed college and school textbooks (CC BY)"
     },
     {
+      "id": "unglue-it",
+      "name": "Unglue.it",
+      "lang": "multi",
+      "version": 1,
+      "file": "sources/unglue-it.json",
+      "sha256": "506ad9b4d8a136af3046df03cd2e748e4e195e0051c45c7501bdae9fa9de453a",
+      "site": "https://unglue.it",
+      "icon": "📗",
+      "license": "Free ebooks: Creative Commons, open access and public domain (run by the Free Ebook Foundation)"
+    },
+    {
       "id": "wikisource-de",
       "name": "Wikisource (Deutsch)",
       "lang": "de",

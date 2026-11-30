@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "unglue-it",
+  "name": "Unglue.it",
+  "version": 1,
+  "lang": "multi",
+  "license": "Free ebooks: Creative Commons, open access and public domain (run by the Free Ebook Foundation)",
+  "site": "https://unglue.it",
+  "icon": "📗",
+  "blurb": "Creative Commons and open-access books, many from university presses",
+  "hosts": [
+    "unglue.it"
+  ],
+  "coverHosts": [
+    "files.unglue.it",
+    "encrypted.google.com"
+  ],
+  "type": "opds",
+  "start": "https://unglue.it/api/opds/epub/?order_by=popular",
+  "search": "https://unglue.it/api/opds/search/?q={searchTerms}",
+  "browse": [
+    { "label": "Popular", "url": "https://unglue.it/api/opds/epub/?order_by=popular" },
+    { "label": "New", "url": "https://unglue.it/api/opds/epub/?order_by=newest" },
+    { "label": "Fiction", "url": "https://unglue.it/api/opds/kw.Fiction/?order_by=popular" },
+    { "label": "Children", "url": "https://unglue.it/api/opds/kw.Juvenile%20fiction/?order_by=popular" },
+    { "label": "Classics", "url": "https://unglue.it/api/opds/kw.Classic%20Literature/?order_by=popular" },
+    { "label": "Science", "url": "https://unglue.it/api/opds/kw.Science/?order_by=popular" },
+    { "label": "History", "url": "https://unglue.it/api/opds/kw.History/?order_by=popular" },
+    { "label": "Nonfiction", "url": "https://unglue.it/api/opds/kw.Nonfiction/?order_by=popular" }
+  ]
+}
