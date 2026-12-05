@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T04:28:01.886Z",
+  "checkedAt": "2026-12-05T12:07:52.822Z",
   "sources": {
     "gutenberg": {
       "name": "Project Gutenberg",
@@ -10,55 +10,55 @@
           "label": "Popular",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 73
+          "ms": 113
         },
         {
           "key": "latest",
           "label": "Latest",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 35
+          "ms": 60
         },
         {
           "key": "fiction",
           "label": "Fiction",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 41
+          "ms": 48
         },
         {
           "key": "children",
           "label": "Children",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 39
+          "ms": 53
         },
         {
           "key": "poetry",
           "label": "Poetry",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 30
+          "ms": 48
         },
         {
           "key": "history",
           "label": "History",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 30
+          "ms": 49
         },
         {
           "key": "science",
           "label": "Science",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 33
+          "ms": 46
         }
       ],
       "search": {
         "ok": false,
         "error": "The site answered 403",
-        "ms": 40
+        "ms": 50
       },
       "book": null,
       "ok": false,
@@ -76,7 +76,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 219
+          "ms": 357
         },
         {
           "key": "en",
@@ -84,7 +84,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 4
+          "ms": 3
         },
         {
           "key": "fr",
@@ -100,7 +100,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "pt",
@@ -108,7 +108,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 1
         },
         {
           "key": "ar",
@@ -116,7 +116,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "zu",
@@ -124,7 +124,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "af",
@@ -132,7 +132,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "l1",
@@ -140,7 +140,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "l2",
@@ -156,7 +156,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "l4",
@@ -164,7 +164,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 4
+          "ms": 1
         },
         {
           "key": "l5",
@@ -178,8 +178,8 @@
       "search": null,
       "book": {
         "ok": false,
-        "error": "\"Kò Sí Ẹni Tó Ní Gbogbo Ọgbọ́n\": the book file is not an EPUB or PDF (application/epub+zip); \"No One Has All the Wisdom\": the book file is not an EPUB or PDF (application/epub+zip); \"Reitumetse o ruta 'm'e oa hae ka AI\": the book file is not an EPUB or PDF (application/epub+zip)",
-        "ms": 2526
+        "error": "\"Where the Water Goes\": the book file is not an EPUB or PDF (application/epub+zip); \"The Warriors Within\": the book file is not an EPUB or PDF (application/epub+zip); \"Kò Sí Ẹni Tó Ní Gbogbo Ọgbọ́n\": the book file is not an EPUB or PDF (application/epub+zip)",
+        "ms": 2358
       },
       "ok": false,
       "working": false
@@ -204,7 +204,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1015
+          "ms": 732
         },
         {
           "key": "hindi",
@@ -212,7 +212,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 450
+          "ms": 601
         },
         {
           "key": "sanskrit",
@@ -220,7 +220,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 714
+          "ms": 695
         },
         {
           "key": "urdu",
@@ -228,7 +228,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 353
+          "ms": 396
         },
         {
           "key": "bengali",
@@ -236,7 +236,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 440
+          "ms": 356
         },
         {
           "key": "gujarati",
@@ -244,26 +244,26 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 456
+          "ms": 473
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 460
+        "ms": 787
       },
       "book": {
         "ok": true,
         "title": "తెలుగు-ఇంగ్లీషు నిఘంటువు (Telugu-English Dictionary)",
         "format": "EPUB",
         "tried": 1,
-        "ms": 15819
+        "ms": 11143
       },
       "pages": {
         "ok": true,
         "count": 976,
         "title": "తెలుగు-ఇంగ్లీషు నిఘంటువు (Telugu-English Dictionary)",
-        "ms": 14011
+        "ms": 9172
       },
       "ok": true,
       "working": true
@@ -278,7 +278,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 789
+          "ms": 752
         },
         {
           "key": "classics",
@@ -286,26 +286,26 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 728
+          "ms": 696
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 415
+        "ms": 358
       },
       "book": {
         "ok": true,
         "title": "Goody Two-Shoes",
         "format": "EPUB",
         "tried": 1,
-        "ms": 3509
+        "ms": 2685
       },
       "pages": {
         "ok": true,
         "count": 16,
         "title": "Goody Two-Shoes",
-        "ms": 841
+        "ms": 894
       },
       "ok": true,
       "working": true
@@ -320,7 +320,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 359
+          "ms": 327
         },
         {
           "key": "mathematics",
@@ -328,7 +328,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "chemistry",
@@ -336,7 +336,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 4
+          "ms": 2
         },
         {
           "key": "biology",
@@ -344,7 +344,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 4
+          "ms": 2
         },
         {
           "key": "physics",
@@ -352,7 +352,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "humanities",
@@ -360,7 +360,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "social-sciences",
@@ -368,7 +368,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 5
+          "ms": 4
         },
         {
           "key": "business",
@@ -376,7 +376,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "medicine",
@@ -392,7 +392,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "statistics",
@@ -400,7 +400,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "earth-sciences",
@@ -408,7 +408,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "trades",
@@ -430,10 +430,10 @@
       "search": null,
       "book": {
         "ok": true,
-        "title": "PSYC C1000 Introduction to Psychology",
+        "title": "Sound Reasoning",
         "format": "PDF",
         "tried": 1,
-        "ms": 544
+        "ms": 1114
       },
       "ok": true,
       "working": true
@@ -448,7 +448,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 267
+          "ms": 377
         },
         {
           "key": "literature",
@@ -456,7 +456,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2
+          "ms": 1
         },
         {
           "key": "history",
@@ -488,7 +488,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1
+          "ms": 0
         },
         {
           "key": "arts",
@@ -496,7 +496,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1
+          "ms": 0
         },
         {
           "key": "education",
@@ -520,7 +520,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1
+          "ms": 0
         }
       ],
       "search": null,
@@ -529,13 +529,13 @@
         "title": "Linguistic Agency: An Introduction",
         "format": "PDF",
         "tried": 1,
-        "ms": 5010
+        "ms": 2806
       },
       "pages": {
         "ok": true,
         "count": 244,
         "title": "Linguistic Agency: An Introduction",
-        "ms": 4150
+        "ms": 2577
       },
       "ok": true,
       "working": true
@@ -550,7 +550,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2544
+          "ms": 1749
         },
         {
           "key": "fiction",
@@ -558,7 +558,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 992
+          "ms": 421
         },
         {
           "key": "children",
@@ -566,7 +566,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 650
+          "ms": 711
         },
         {
           "key": "poetry",
@@ -574,7 +574,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 959
+          "ms": 217
         },
         {
           "key": "history",
@@ -582,7 +582,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1148
+          "ms": 261
         },
         {
           "key": "science",
@@ -590,7 +590,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1249
+          "ms": 433
         },
         {
           "key": "philosophy",
@@ -598,26 +598,26 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 664
+          "ms": 209
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 2662
+        "ms": 1650
       },
       "book": {
         "ok": true,
         "title": "Pride and Prejudice",
         "format": "EPUB",
         "tried": 1,
-        "ms": 10956
+        "ms": 6970
       },
       "pages": {
         "ok": true,
         "count": 572,
         "title": "Pride and Prejudice",
-        "ms": 9283
+        "ms": 5624
       },
       "ok": true,
       "working": true
@@ -632,7 +632,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 732
+          "ms": 380
         },
         {
           "key": "new",
@@ -640,7 +640,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 416
+          "ms": 304
         },
         {
           "key": "es",
@@ -648,20 +648,20 @@
           "ok": true,
           "count": 11,
           "covers": 11,
-          "ms": 286
+          "ms": 203
         }
       ],
       "search": {
         "ok": true,
         "count": 3,
-        "ms": 249
+        "ms": 201
       },
       "book": {
         "ok": true,
         "title": "Additive Manufacturing Essentials",
         "format": "PDF",
         "tried": 1,
-        "ms": 33
+        "ms": 280
       },
       "ok": true,
       "working": true
@@ -676,7 +676,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 288
+          "ms": 280
         },
         {
           "key": "literature",
@@ -684,7 +684,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1
+          "ms": 0
         },
         {
           "key": "arts",
@@ -724,7 +724,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1
+          "ms": 0
         },
         {
           "key": "religion",
@@ -732,7 +732,7 @@
           "ok": true,
           "count": 9,
           "covers": 9,
-          "ms": 1
+          "ms": 0
         },
         {
           "key": "education",
@@ -740,7 +740,7 @@
           "ok": true,
           "count": 8,
           "covers": 8,
-          "ms": 1
+          "ms": 0
         }
       ],
       "search": null,
@@ -749,13 +749,13 @@
         "title": "The Ohiomachine",
         "format": "PDF",
         "tried": 1,
-        "ms": 5627
+        "ms": 4401
       },
       "pages": {
         "ok": true,
         "count": 161,
         "title": "The Ohiomachine",
-        "ms": 4881
+        "ms": 4075
       },
       "ok": true,
       "working": true
@@ -780,7 +780,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 637
+          "ms": 461
         },
         {
           "key": "medicine",
@@ -788,7 +788,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 539
+          "ms": 512
         },
         {
           "key": "anatomy",
@@ -796,7 +796,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 537
+          "ms": 847
         },
         {
           "key": "hygiene",
@@ -804,7 +804,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 549
+          "ms": 843
         },
         {
           "key": "botany",
@@ -812,7 +812,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 450
+          "ms": 256
         },
         {
           "key": "surgery",
@@ -820,7 +820,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 277
+          "ms": 884
         },
         {
           "key": "psychology",
@@ -828,7 +828,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 538
+          "ms": 258
         },
         {
           "key": "pharmacy",
@@ -836,7 +836,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 592
+          "ms": 647
         },
         {
           "key": "food",
@@ -844,7 +844,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 201
+          "ms": 258
         },
         {
           "key": "alchemy",
@@ -852,26 +852,26 @@
           "ok": true,
           "count": 24,
           "covers": 23,
-          "ms": 200
+          "ms": 249
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 735
+        "ms": 1060
       },
       "book": {
         "ok": true,
         "title": "L'homoeopathie à l'Académie de médecine de Belgique en 1877 : réponse au défi de M. le professeur Crocq / par le docteur Gailliard.",
         "format": "PDF",
         "tried": 1,
-        "ms": 1472
+        "ms": 2618
       },
       "pages": {
         "ok": true,
         "count": 122,
         "title": "L'homoeopathie à l'Académie de médecine de Belgique en 1877 : réponse au défi de M. le professeur Crocq / par le docteur Gailliard.",
-        "ms": 411
+        "ms": 409
       },
       "ok": true,
       "working": true
@@ -886,7 +886,7 @@
           "ok": true,
           "count": 10,
           "covers": 0,
-          "ms": 225
+          "ms": 378
         },
         {
           "key": "shir",
@@ -894,7 +894,7 @@
           "ok": true,
           "count": 27,
           "covers": 0,
-          "ms": 157
+          "ms": 203
         },
         {
           "key": "qissa",
@@ -902,20 +902,20 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 165
+          "ms": 260
         }
       ],
       "search": {
         "ok": true,
         "count": 12,
-        "ms": 308
+        "ms": 402
       },
       "book": {
         "ok": true,
         "title": "رواية",
         "format": "EPUB",
         "tried": 1,
-        "ms": 722
+        "ms": 500
       },
       "ok": true,
       "working": true
@@ -930,7 +930,7 @@
           "ok": true,
           "count": 18,
           "covers": 0,
-          "ms": 206
+          "ms": 387
         },
         {
           "key": "kobita",
@@ -938,7 +938,7 @@
           "ok": true,
           "count": 7,
           "covers": 0,
-          "ms": 201
+          "ms": 262
         },
         {
           "key": "uponyas",
@@ -946,20 +946,20 @@
           "ok": true,
           "count": 46,
           "covers": 0,
-          "ms": 143
+          "ms": 259
         }
       ],
       "search": {
         "ok": true,
         "count": 13,
-        "ms": 136
+        "ms": 226
       },
       "book": {
         "ok": true,
         "title": "গল্প-দশক",
         "format": "EPUB",
         "tried": 1,
-        "ms": 652
+        "ms": 722
       },
       "ok": true,
       "working": true
@@ -974,7 +974,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 275
+          "ms": 385
         },
         {
           "key": "maerchen",
@@ -982,7 +982,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 88
+          "ms": 142
         },
         {
           "key": "lyrik",
@@ -990,7 +990,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 133
+          "ms": 152
         },
         {
           "key": "drama",
@@ -998,20 +998,20 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 92
+          "ms": 135
         }
       ],
       "search": {
         "ok": true,
         "count": 36,
-        "ms": 193
+        "ms": 206
       },
       "book": {
         "ok": true,
         "title": "Das Schloß",
         "format": "EPUB",
         "tried": 1,
-        "ms": 714
+        "ms": 761
       },
       "ok": true,
       "working": true
@@ -1026,7 +1026,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 193
+          "ms": 436
         },
         {
           "key": "cuentos",
@@ -1034,7 +1034,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 102
+          "ms": 193
         },
         {
           "key": "poemas",
@@ -1042,7 +1042,7 @@
           "ok": true,
           "count": 47,
           "covers": 0,
-          "ms": 139
+          "ms": 235
         },
         {
           "key": "teatro",
@@ -1050,20 +1050,20 @@
           "ok": true,
           "count": 6,
           "covers": 0,
-          "ms": 78
+          "ms": 104
         }
       ],
       "search": {
         "ok": true,
         "count": 25,
-        "ms": 125
+        "ms": 236
       },
       "book": {
         "ok": true,
         "title": "Atalaya de la vida humana",
         "format": "EPUB",
         "tried": 1,
-        "ms": 539
+        "ms": 730
       },
       "ok": true,
       "working": true
@@ -1078,15 +1078,15 @@
           "ok": true,
           "count": 46,
           "covers": 0,
-          "ms": 143
+          "ms": 234
         },
         {
           "key": "contes",
           "label": "Contes",
           "ok": true,
-          "count": 42,
+          "count": 43,
           "covers": 0,
-          "ms": 74
+          "ms": 145
         },
         {
           "key": "poemes",
@@ -1094,7 +1094,7 @@
           "ok": true,
           "count": 44,
           "covers": 0,
-          "ms": 94
+          "ms": 134
         },
         {
           "key": "theatre",
@@ -1102,20 +1102,20 @@
           "ok": true,
           "count": 48,
           "covers": 0,
-          "ms": 86
+          "ms": 159
         }
       ],
       "search": {
         "ok": true,
         "count": 40,
-        "ms": 162
+        "ms": 252
       },
       "book": {
         "ok": true,
         "title": "Vie et opinions de Tristram Shandy",
         "format": "EPUB",
         "tried": 1,
-        "ms": 16543
+        "ms": 3328
       },
       "ok": true,
       "working": true
@@ -1130,7 +1130,7 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 192
+          "ms": 325
         },
         {
           "key": "shirim",
@@ -1138,20 +1138,20 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 248
+          "ms": 318
         }
       ],
       "search": {
         "ok": true,
         "count": 1,
-        "ms": 160
+        "ms": 237
       },
       "book": {
         "ok": true,
         "title": "ספר סיפורי מעשיות",
         "format": "EPUB",
         "tried": 1,
-        "ms": 1286
+        "ms": 918
       },
       "ok": true,
       "working": true
@@ -1166,7 +1166,7 @@
           "ok": true,
           "count": 23,
           "covers": 0,
-          "ms": 340
+          "ms": 258
         },
         {
           "key": "kavita",
@@ -1174,7 +1174,7 @@
           "ok": true,
           "count": 12,
           "covers": 0,
-          "ms": 216
+          "ms": 240
         },
         {
           "key": "upanyas",
@@ -1182,7 +1182,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 158
+          "ms": 209
         },
         {
           "key": "natak",
@@ -1190,20 +1190,20 @@
           "ok": true,
           "count": 18,
           "covers": 0,
-          "ms": 131
+          "ms": 206
         }
       ],
       "search": {
         "ok": true,
         "count": 12,
-        "ms": 136
+        "ms": 209
       },
       "book": {
         "ok": true,
         "title": "कहानी खत्म हो गई",
         "format": "EPUB",
         "tried": 1,
-        "ms": 835
+        "ms": 866
       },
       "ok": true,
       "working": true
@@ -1218,7 +1218,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 193
+          "ms": 318
         },
         {
           "key": "racconti",
@@ -1226,7 +1226,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 113
+          "ms": 195
         },
         {
           "key": "poesie",
@@ -1234,7 +1234,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 110
+          "ms": 188
         },
         {
           "key": "teatro",
@@ -1242,20 +1242,20 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 97
+          "ms": 193
         }
       ],
       "search": {
         "ok": true,
         "count": 26,
-        "ms": 149
+        "ms": 220
       },
       "book": {
         "ok": true,
         "title": "Filocolo",
         "format": "EPUB",
         "tried": 1,
-        "ms": 3203
+        "ms": 3106
       },
       "ok": true,
       "working": true
@@ -1270,7 +1270,7 @@
           "ok": true,
           "count": 14,
           "covers": 0,
-          "ms": 268
+          "ms": 482
         },
         {
           "key": "si",
@@ -1278,20 +1278,20 @@
           "ok": true,
           "count": 20,
           "covers": 0,
-          "ms": 159
+          "ms": 252
         }
       ],
       "search": {
         "ok": true,
         "count": 4,
-        "ms": 162
+        "ms": 231
       },
       "book": {
         "ok": true,
         "title": "시와 소설 편집후기",
         "format": "EPUB",
         "tried": 1,
-        "ms": 683
+        "ms": 707
       },
       "ok": true,
       "working": true
@@ -1306,7 +1306,7 @@
           "ok": true,
           "count": 13,
           "covers": 0,
-          "ms": 218
+          "ms": 316
         },
         {
           "key": "kavita",
@@ -1314,20 +1314,20 @@
           "ok": true,
           "count": 11,
           "covers": 0,
-          "ms": 104
+          "ms": 221
         }
       ],
       "search": {
         "ok": true,
         "count": 8,
-        "ms": 139
+        "ms": 153
       },
       "book": {
         "ok": true,
         "title": "ਨਿੱਕੀ ਕਹਾਣੀ ਅਤੇ ਪੰਜਾਬੀ ਨਿੱਕੀ ਕਹਾਣੀ",
         "format": "EPUB",
         "tried": 1,
-        "ms": 764
+        "ms": 739
       },
       "ok": true,
       "working": true
@@ -1342,7 +1342,7 @@
           "ok": true,
           "count": 23,
           "covers": 0,
-          "ms": 223
+          "ms": 339
         },
         {
           "key": "wiersze",
@@ -1350,7 +1350,7 @@
           "ok": true,
           "count": 45,
           "covers": 0,
-          "ms": 203
+          "ms": 248
         },
         {
           "key": "basnie",
@@ -1358,20 +1358,20 @@
           "ok": true,
           "count": 20,
           "covers": 0,
-          "ms": 107
+          "ms": 270
         }
       ],
       "search": {
         "ok": true,
         "count": 12,
-        "ms": 139
+        "ms": 213
       },
       "book": {
         "ok": true,
         "title": "Powieść",
         "format": "EPUB",
         "tried": 1,
-        "ms": 205
+        "ms": 267
       },
       "ok": true,
       "working": true
@@ -1386,7 +1386,7 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 127
+          "ms": 201
         },
         {
           "key": "contos",
@@ -1394,7 +1394,7 @@
           "ok": true,
           "count": 6,
           "covers": 0,
-          "ms": 82
+          "ms": 121
         },
         {
           "key": "poemas",
@@ -1402,7 +1402,7 @@
           "ok": true,
           "count": 7,
           "covers": 0,
-          "ms": 82
+          "ms": 121
         },
         {
           "key": "teatro",
@@ -1410,20 +1410,20 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 69
+          "ms": 97
         }
       ],
       "search": {
         "ok": true,
         "count": 21,
-        "ms": 167
+        "ms": 204
       },
       "book": {
         "ok": true,
         "title": "Os Noivos (Alessandro Manzoni)",
         "format": "EPUB",
         "tried": 1,
-        "ms": 182
+        "ms": 263
       },
       "ok": true,
       "working": true
@@ -1438,7 +1438,7 @@
           "ok": true,
           "count": 35,
           "covers": 0,
-          "ms": 231
+          "ms": 337
         },
         {
           "key": "rasskazy",
@@ -1446,36 +1446,36 @@
           "ok": true,
           "count": 41,
           "covers": 0,
-          "ms": 124
+          "ms": 204
         },
         {
           "key": "stihi",
           "label": "Стихотворения",
           "ok": true,
-          "count": 46,
+          "count": 45,
           "covers": 0,
-          "ms": 145
+          "ms": 233
         },
         {
           "key": "pesy",
           "label": "Пьесы",
           "ok": true,
-          "count": 15,
+          "count": 16,
           "covers": 0,
-          "ms": 240
+          "ms": 349
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 211
+        "ms": 355
       },
       "book": {
         "ok": true,
         "title": "Братья Карамазовы (Достоевский)",
         "format": "EPUB",
         "tried": 1,
-        "ms": 2629
+        "ms": 2638
       },
       "ok": true,
       "working": true
@@ -1490,7 +1490,7 @@
           "ok": true,
           "count": 36,
           "covers": 0,
-          "ms": 268
+          "ms": 267
         },
         {
           "key": "purana",
@@ -1498,7 +1498,7 @@
           "ok": true,
           "count": 14,
           "covers": 0,
-          "ms": 151
+          "ms": 230
         },
         {
           "key": "kavya",
@@ -1506,20 +1506,20 @@
           "ok": true,
           "count": 31,
           "covers": 0,
-          "ms": 183
+          "ms": 304
         }
       ],
       "search": {
         "ok": true,
         "count": 11,
-        "ms": 162
+        "ms": 239
       },
       "book": {
         "ok": true,
         "title": "उपनिषदः",
         "format": "EPUB",
         "tried": 1,
-        "ms": 695
+        "ms": 771
       },
       "ok": true,
       "working": true
@@ -1534,7 +1534,7 @@
           "ok": true,
           "count": 12,
           "covers": 0,
-          "ms": 264
+          "ms": 273
         },
         {
           "key": "kavithai",
@@ -1542,7 +1542,7 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 164
+          "ms": 240
         },
         {
           "key": "novel",
@@ -1550,20 +1550,20 @@
           "ok": true,
           "count": 14,
           "covers": 0,
-          "ms": 232
+          "ms": 253
         }
       ],
       "search": {
         "ok": true,
         "count": 16,
-        "ms": 117
+        "ms": 232
       },
       "book": {
         "ok": true,
         "title": "ஸினிமாக் கதை",
         "format": "EPUB",
         "tried": 1,
-        "ms": 647
+        "ms": 730
       },
       "ok": true,
       "working": true
@@ -1578,7 +1578,7 @@
           "ok": true,
           "count": 7,
           "covers": 0,
-          "ms": 295
+          "ms": 390
         },
         {
           "key": "kavita",
@@ -1586,20 +1586,20 @@
           "ok": true,
           "count": 6,
           "covers": 0,
-          "ms": 223
+          "ms": 200
         }
       ],
       "search": {
         "ok": true,
         "count": 15,
-        "ms": 187
+        "ms": 264
       },
       "book": {
         "ok": true,
         "title": "గుణసుందరి కథ",
         "format": "EPUB",
         "tried": 1,
-        "ms": 641
+        "ms": 672
       },
       "ok": true,
       "working": true
@@ -1612,9 +1612,9 @@
           "key": "opovidannia",
           "label": "Оповідання · Stories",
           "ok": true,
-          "count": 28,
+          "count": 27,
           "covers": 0,
-          "ms": 208
+          "ms": 489
         },
         {
           "key": "virshi",
@@ -1622,28 +1622,28 @@
           "ok": true,
           "count": 36,
           "covers": 0,
-          "ms": 135
+          "ms": 189
         },
         {
           "key": "povist",
           "label": "Повісті · Novellas",
           "ok": true,
-          "count": 29,
+          "count": 28,
           "covers": 0,
-          "ms": 152
+          "ms": 239
         }
       ],
       "search": {
         "ok": true,
         "count": 16,
-        "ms": 138
+        "ms": 239
       },
       "book": {
         "ok": true,
         "title": "Народні оповідання",
         "format": "EPUB",
         "tried": 1,
-        "ms": 644
+        "ms": 822
       },
       "ok": true,
       "working": true
@@ -1658,15 +1658,15 @@
           "ok": true,
           "count": 18,
           "covers": 0,
-          "ms": 203
+          "ms": 322
         },
         {
           "key": "shi",
           "label": "詩 · Poems",
           "ok": true,
-          "count": 38,
+          "count": 39,
           "covers": 0,
-          "ms": 256
+          "ms": 329
         },
         {
           "key": "shiji",
@@ -1674,20 +1674,20 @@
           "ok": true,
           "count": 16,
           "covers": 0,
-          "ms": 228
+          "ms": 278
         }
       ],
       "search": {
         "ok": true,
         "count": 11,
-        "ms": 142
+        "ms": 248
       },
       "book": {
         "ok": true,
         "title": "張資平氏的「小說學」",
         "format": "EPUB",
         "tried": 1,
-        "ms": 231
+        "ms": 252
       },
       "ok": true,
       "working": true
@@ -1702,7 +1702,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 272
+          "ms": 211
         },
         {
           "key": "stories",
@@ -1710,7 +1710,7 @@
           "ok": true,
           "count": 34,
           "covers": 0,
-          "ms": 120
+          "ms": 148
         },
         {
           "key": "poems",
@@ -1718,7 +1718,7 @@
           "ok": true,
           "count": 39,
           "covers": 0,
-          "ms": 118
+          "ms": 154
         },
         {
           "key": "plays",
@@ -1726,20 +1726,20 @@
           "ok": true,
           "count": 49,
           "covers": 0,
-          "ms": 79
+          "ms": 122
         }
       ],
       "search": {
         "ok": true,
         "count": 45,
-        "ms": 173
+        "ms": 273
       },
       "book": {
         "ok": true,
         "title": "Les Misérables",
         "format": "EPUB",
         "tried": 1,
-        "ms": 719
+        "ms": 750
       },
       "ok": true,
       "working": true

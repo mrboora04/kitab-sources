@@ -1,7 +1,7 @@
 | Source | State | Lists | Search | Book download | Read now |
 |---|---|---|---|---|---|
 | Project Gutenberg (`gutenberg`) | ❔ blocks GitHub | 0/7 | ✗ The site answered 403 | – | – |
-| African Storybook (`african-storybook`) | ❌ not working | 13/13 | – | ✗ "Kò Sí Ẹni Tó Ní Gbogbo Ọgbọ́n": the book file is not an EPUB or PDF (application/epub+zip); "No One Has All the Wisdom": the book file is not an EPUB or PDF (application/epub+zip); "Reitumetse o ruta 'm'e oa hae ka AI": the book file is not an EPUB or PDF (application/epub+zip) | – |
+| African Storybook (`african-storybook`) | ❌ not working | 13/13 | – | ✗ "Where the Water Goes": the book file is not an EPUB or PDF (application/epub+zip); "The Warriors Within": the book file is not an EPUB or PDF (application/epub+zip); "Kò Sí Ẹni Tó Ní Gbogbo Ọgbọ́n": the book file is not an EPUB or PDF (application/epub+zip) | – |
 | The Anarchist Library (`anarchist-library`) | skipped | – | – | – | – |
 | Digital Library of India (`digital-library-india`) | ✅ working | 6/6 | ✓ | ✓ | ✓ 976 pages |
 | Free Scanned Books (`internet-archive`) | ✅ working | 2/2 | ✓ | ✓ | ✓ 16 pages |
