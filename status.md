@@ -1,13 +1,13 @@
 | Source | State | Lists | Search | Book download | Read now |
 |---|---|---|---|---|---|
 | Project Gutenberg (`gutenberg`) | ❔ blocks GitHub | 0/7 | ✗ The site answered 403 | – | – |
-| African Storybook (`african-storybook`) | ❌ not working | 13/13 | – | ✗ "Where the Water Goes": the book file is not an EPUB or PDF (application/epub+zip); "The Warriors Within": the book file is not an EPUB or PDF (application/epub+zip); "Kò Sí Ẹni Tó Ní Gbogbo Ọgbọ́n": the book file is not an EPUB or PDF (application/epub+zip) | – |
+| African Storybook (`african-storybook`) | ❌ not working | 13/13 | – | ✗ "Mlima Unaosogea": the book file is not an EPUB or PDF (application/epub+zip); "Our Feelings Book": the book file is not an EPUB or PDF (application/epub+zip); "Emotions come and go": the book file is not an EPUB or PDF (application/epub+zip) | – |
 | The Anarchist Library (`anarchist-library`) | skipped | – | – | – | – |
 | Digital Library of India (`digital-library-india`) | ✅ working | 6/6 | ✓ | ✓ | ✓ 976 pages |
 | Free Scanned Books (`internet-archive`) | ✅ working | 2/2 | ✓ | ✓ | ✓ 16 pages |
 | LibreTexts (`libretexts`) | ✅ working | 14/14 | – | ✓ | – |
 | Open Book Publishers (`open-book-publishers`) | ✅ working | 10/10 | – | ✓ | ✓ 256 pages |
-| Open Library (`open-library`) | ✅ working | 7/7 | ✓ | ✓ | ✓ 572 pages |
+| Open Library (`open-library`) | ⚠️ partly | 6/7 | ✓ | ✓ | ✓ 572 pages |
 | OpenStax Textbooks (`openstax`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | punctum books (`punctum-books`) | ✅ working | 9/9 | – | ✓ | ✓ 161 pages |
 | Unglue.it (`unglue-it`) | skipped | – | – | – | – |
