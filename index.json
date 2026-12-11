@@ -39,9 +39,9 @@
       "id": "internet-archive",
       "name": "Free Scanned Books",
       "lang": "multi",
-      "version": 8,
+      "version": 9,
       "file": "sources/internet-archive.json",
-      "sha256": "82a8a3bb981ded6ad42edb4e0b8317cd37467c68ee14f3b9e225d934f5475cb0",
+      "sha256": "8b9c0982cdbd31b7bc0316ca18210dfc9e664de942b74a1ae99f8b9f821b86ad",
       "site": "https://archive.org/details/texts",
       "icon": "🏛️",
       "license": "Free to read scans (Internet Archive)"
