@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "wikibooks",
+  "name": "Wikibooks",
+  "version": 1,
+  "lang": "en",
+  "license": "Free textbooks written by volunteers (CC BY-SA)",
+  "site": "https://en.wikibooks.org",
+  "icon": "📗",
+  "blurb": "Open textbooks on computing, science, languages and more, written by volunteers",
+  "hosts": [
+    "en.wikibooks.org"
+  ],
+  "type": "json",
+  "search": {
+    "url": "https://en.wikibooks.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch={q}",
+    "list": "query.search",
+    "pager": {
+      "total": "query.searchinfo.totalhits",
+      "per": 50
+    },
+    "map": {
+      "id": "pageid",
+      "title": "title",
+      "summary": "snippet",
+      "formats": [
+        {
+          "format": "PDF",
+          "url": {
+            "tpl": "https://en.wikibooks.org/api/rest_v1/page/pdf/{title|enc}"
+          }
+        }
+      ]
+    },
+    "skip": {
+      "title": "/"
+    },
+    "match": "title"
+  },
+  "browse": [
+    {
+      "key": "featured",
+      "label": "Featured books",
+      "url": "https://en.wikibooks.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&sroffset={offset}&srprop=snippet&format=json&formatversion=2&srsearch=deepcat%3A%22Featured%20books%22"
+    }
+  ]
+}

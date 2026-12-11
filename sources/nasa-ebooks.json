@@ -1,0 +1,32 @@
+{
+  "blurb": "NASA's own history books: Apollo, the Shuttle, aeronautics and space science",
+  "browse": [
+    {
+      "key": "new",
+      "label": "Newest",
+      "sort": "added"
+    },
+    {
+      "key": "history",
+      "label": "History",
+      "sort": "added",
+      "where": {
+        "topic": "History"
+      }
+    }
+  ],
+  "catalog": "https://raw.githubusercontent.com/mrboora04/kitab-sources/main/catalogs/nasa-ebooks.json",
+  "hosts": [
+    "raw.githubusercontent.com",
+    "*.nasa.gov"
+  ],
+  "icon": "🚀",
+  "id": "nasa-ebooks",
+  "lang": "en",
+  "license": "US government works, generally public domain (NASA History Series)",
+  "name": "NASA e-Books",
+  "schema": 1,
+  "site": "https://www.nasa.gov/ebooks",
+  "type": "catalog",
+  "version": 1
+}

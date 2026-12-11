@@ -36,6 +36,17 @@
       "license": "Free to read scans of books published before 1930 (Digital Library of India, on the Internet Archive)"
     },
     {
+      "id": "ecampus-ontario",
+      "name": "eCampusOntario Open Library",
+      "lang": "multi",
+      "version": 1,
+      "file": "sources/ecampus-ontario.json",
+      "sha256": "38e18acdbce637ada601642e75e355e8928c8ae48b357674a7d41fc42f42513e",
+      "site": "https://openlibrary.ecampusontario.ca",
+      "icon": "🍁",
+      "license": "Open educational resources from Ontario colleges and universities, mostly Creative Commons"
+    },
+    {
       "id": "internet-archive",
       "name": "Free Scanned Books",
       "lang": "multi",
@@ -56,6 +67,17 @@
       "site": "https://libretexts.org",
       "icon": "🧪",
       "license": "Open textbooks under Creative Commons licences or in the public domain (LibreTexts, a US non-profit)"
+    },
+    {
+      "id": "nasa-ebooks",
+      "name": "NASA e-Books",
+      "lang": "en",
+      "version": 1,
+      "file": "sources/nasa-ebooks.json",
+      "sha256": "179abfc0c2e5634457d181e21ec846ff50e48f45c9874ae0eb8ff0533a449b51",
+      "site": "https://www.nasa.gov/ebooks",
+      "icon": "🚀",
+      "license": "US government works, generally public domain (NASA History Series)"
     },
     {
       "id": "open-book-publishers",
@@ -122,6 +144,17 @@
       "site": "https://wellcomecollection.org",
       "icon": "⚕️",
       "license": "Digitised books in the public domain or under Creative Commons licences (Wellcome Collection, London)"
+    },
+    {
+      "id": "wikibooks",
+      "name": "Wikibooks",
+      "lang": "en",
+      "version": 1,
+      "file": "sources/wikibooks.json",
+      "sha256": "0d61833c8de23de65f966df6efb267a5dd2201ee22869b9fd1ec771008da2eb3",
+      "site": "https://en.wikibooks.org",
+      "icon": "📗",
+      "license": "Free textbooks written by volunteers (CC BY-SA)"
     },
     {
       "id": "wikisource-ar",
