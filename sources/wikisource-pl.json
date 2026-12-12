@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-pl",
   "name": "Wikiźródła · Wikisource (Polski)",
-  "version": 1,
+  "version": 2,
   "lang": "pl",
   "license": "Public domain and freely licensed texts",
   "site": "https://pl.wikisource.org",
@@ -22,7 +22,10 @@
     "map": {
       "id": "pageid",
       "title": "title",
-      "summary": "snippet",
+      "summary": {
+        "path": "snippet",
+        "cut": "{pageid}"
+      },
       "formats": [
         {
           "format": "EPUB",

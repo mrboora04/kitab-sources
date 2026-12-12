@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-sa",
   "name": "विकिस्रोतः · Wikisource (Sanskrit)",
-  "version": 1,
+  "version": 2,
   "lang": "sa",
   "license": "Public domain and freely licensed texts",
   "site": "https://sa.wikisource.org",
@@ -22,7 +22,10 @@
     "map": {
       "id": "pageid",
       "title": "title",
-      "summary": "snippet",
+      "summary": {
+        "path": "snippet",
+        "cut": "{pageid}"
+      },
       "formats": [
         {
           "format": "EPUB",

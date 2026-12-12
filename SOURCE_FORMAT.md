@@ -63,6 +63,7 @@ Every address in the file must be `https://` and on one of the `hosts`.
 - `list` is where the list of books is in the answer. A path like `a.b.c` follows keys; `[]` means "every item of this list" (`authors[].name`).
 - `next` is where the answer holds the address of the next page. If the site uses page numbers instead, use `"pager": { "total": "response.numFound", "per": 25 }`.
 - A value is a path (`"title"`) or a template (`{ "tpl": "https://x.org/img/{identifier}" }`) where `{path}` is filled from the book's data. If a part is missing the value is left empty. Write `{title|enc}` to make a value safe to put inside a web address, and `{ia.0}` for the first item of a list.
+  - A path can also be written `{ "path": "snippet", "cut": "{pageid}" }`: `cut` keeps only the text before the first place the filled-in `cut` appears (Kitab 1.53). Wikisource uses it to drop the page number and repeated header from its search snippets. `unless` works here too.
 - A `browse` list can have its own `map`; otherwise it reads the answer the way `search` does.
 
 ### Two requests per book (`detail`)

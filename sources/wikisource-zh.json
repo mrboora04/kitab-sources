@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-zh",
   "name": "维基文库 · Wikisource (Chinese)",
-  "version": 1,
+  "version": 2,
   "lang": "zh",
   "license": "Public domain and freely licensed texts",
   "site": "https://zh.wikisource.org",
@@ -22,7 +22,10 @@
     "map": {
       "id": "pageid",
       "title": "title",
-      "summary": "snippet",
+      "summary": {
+        "path": "snippet",
+        "cut": "{pageid}"
+      },
       "formats": [
         {
           "format": "EPUB",

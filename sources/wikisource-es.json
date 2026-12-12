@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-es",
   "name": "Wikisource (Español)",
-  "version": 4,
+  "version": 5,
   "lang": "es",
   "license": "Public domain and freely licensed texts",
   "site": "https://es.wikisource.org",
@@ -22,7 +22,10 @@
     "map": {
       "id": "pageid",
       "title": "title",
-      "summary": "snippet",
+      "summary": {
+        "path": "snippet",
+        "cut": "{pageid}"
+      },
       "formats": [
         {
           "format": "EPUB",

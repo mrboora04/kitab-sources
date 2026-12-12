@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-ta",
   "name": "விக்கிமூலம் · Wikisource (Tamil)",
-  "version": 1,
+  "version": 2,
   "lang": "ta",
   "license": "Public domain and freely licensed texts",
   "site": "https://ta.wikisource.org",
@@ -22,7 +22,10 @@
     "map": {
       "id": "pageid",
       "title": "title",
-      "summary": "snippet",
+      "summary": {
+        "path": "snippet",
+        "cut": "{pageid}"
+      },
       "formats": [
         {
           "format": "EPUB",

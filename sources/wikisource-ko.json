@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wikisource-ko",
   "name": "위키문헌 · Wikisource (Korean)",
-  "version": 1,
+  "version": 2,
   "lang": "ko",
   "license": "Public domain and freely licensed texts",
   "site": "https://ko.wikisource.org",
@@ -22,7 +22,10 @@
     "map": {
       "id": "pageid",
       "title": "title",
-      "summary": "snippet",
+      "summary": {
+        "path": "snippet",
+        "cut": "{pageid}"
+      },
       "formats": [
         {
           "format": "EPUB",
