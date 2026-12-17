@@ -8,7 +8,7 @@
 | Free Scanned Books (`internet-archive`) | ✅ working | 2/2 | ✓ | ✓ | ✓ 16 pages |
 | LibreTexts (`libretexts`) | ✅ working | 14/14 | – | ✓ | – |
 | NASA e-Books (`nasa-ebooks`) | ✅ working | 2/2 | – | ✓ | – |
-| Open Book Publishers (`open-book-publishers`) | ✅ working | 10/10 | – | ✓ | ✓ 582 pages |
+| Open Book Publishers (`open-book-publishers`) | ✅ working | 10/10 | – | ✓ | ✓ 282 pages |
 | Open Library (`open-library`) | ✅ working | 7/7 | ✓ | ✓ | ✓ 572 pages |
 | OpenStax Textbooks (`openstax`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | punctum books (`punctum-books`) | ✅ working | 9/9 | – | ✓ | ✓ 425 pages |
