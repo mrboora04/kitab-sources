@@ -8,10 +8,10 @@
 | Free Scanned Books (`internet-archive`) | ✅ working | 2/2 | ✓ | ✓ | ✓ 16 pages |
 | LibreTexts (`libretexts`) | ✅ working | 14/14 | – | ✓ | – |
 | NASA e-Books (`nasa-ebooks`) | ✅ working | 2/2 | – | ✓ | – |
-| Open Book Publishers (`open-book-publishers`) | ✅ working | 10/10 | – | ✓ | ✓ 282 pages |
+| Open Book Publishers (`open-book-publishers`) | ✅ working | 10/10 | – | ✓ | ✓ 212 pages |
 | Open Library (`open-library`) | ✅ working | 7/7 | ✓ | ✓ | ✓ 572 pages |
 | OpenStax Textbooks (`openstax`) | ✅ working | 3/3 | ✓ | ✓ | – |
-| punctum books (`punctum-books`) | ✅ working | 9/9 | – | ✓ | ✓ 425 pages |
+| punctum books (`punctum-books`) | ✅ working | 9/9 | – | ✓ | ✓ 137 pages |
 | Unglue.it (`unglue-it`) | skipped | – | – | – | – |
 | Wellcome Collection (`wellcome-collection`) | ✅ working | 10/10 | ✓ | ✓ | ✓ 122 pages |
 | Wikibooks (`wikibooks`) | ✅ working | 1/1 | ✓ | ✓ | – |
