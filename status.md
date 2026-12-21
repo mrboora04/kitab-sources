@@ -5,7 +5,7 @@
 | The Anarchist Library (`anarchist-library`) | skipped | – | – | – | – |
 | Digital Library of India (`digital-library-india`) | ✅ working | 6/6 | ✓ | ✓ | ✓ 976 pages |
 | eCampusOntario Open Library (`ecampus-ontario`) | ✅ working | 1/1 | ✓ | ✓ | – |
-| Free Scanned Books (`internet-archive`) | ✅ working | 2/2 | ✓ | ✓ | ✓ 16 pages |
+| Free Scanned Books (`internet-archive`) | ⚠️ partly | 2/2 | ✓ | ✓ | ✗ The site answered 500 |
 | LibreTexts (`libretexts`) | ✅ working | 14/14 | – | ✓ | – |
 | NASA e-Books (`nasa-ebooks`) | ✅ working | 2/2 | – | ✓ | – |
 | Open Book Publishers (`open-book-publishers`) | ✅ working | 10/10 | – | ✓ | ✓ 212 pages |
@@ -19,7 +19,7 @@
 | উইকিসংকলন · Wikisource (Bengali) (`wikisource-bn`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Wikisource (Deutsch) (`wikisource-de`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Español) (`wikisource-es`) | ✅ working | 4/4 | ✓ | ✓ | – |
-| Wikisource (Français) (`wikisource-fr`) | ✅ working | 4/4 | ✓ | ✓ | – |
+| Wikisource (Français) (`wikisource-fr`) | ⚠️ partly | 3/4 | ✓ | ✓ | – |
 | ויקיטקסט · Wikisource (Hebrew) (`wikisource-he`) | ✅ working | 2/2 | ✓ | ✓ | – |
 | विकिस्रोत · Wikisource (Hindi) (`wikisource-hi`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Italiano) (`wikisource-it`) | ✅ working | 4/4 | ✓ | ✓ | – |
