@@ -51,6 +51,8 @@ for (const f of files) {
   sources.push({
     id: d.id, name: d.name, lang: d.lang || 'multi', version: d.version, file: `sources/${f}`,
     sha256: createHash('sha256').update(text, 'utf8').digest('hex'), site: d.site || '', icon: d.icon || '', license: d.license,
+    // what Kitab shows before the source is added: what it has, and which languages it can show books in
+    blurb: d.blurb || '', langs: d.lang && d.lang !== 'multi' ? [d.lang] : Object.keys((d.langFilter && d.langFilter.values) || {}),
   });
   console.log(`✓ ${f} (v${d.version})`);
 }
