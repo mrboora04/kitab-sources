@@ -11,7 +11,15 @@
       "sha256": "2451ae85c2cec97de20787fdb124140d8e372a9ac51bc7d0d728e497a946241b",
       "site": "https://www.africanstorybook.org",
       "icon": "🦓",
-      "license": "Openly licensed picture storybooks for children (CC BY 4.0)"
+      "license": "Openly licensed picture storybooks for children (CC BY 4.0)",
+      "blurb": "Picture storybooks for children in 150+ languages",
+      "langs": [
+        "en",
+        "fr",
+        "es",
+        "pt",
+        "ar"
+      ]
     },
     {
       "id": "anarchist-library",
@@ -22,7 +30,11 @@
       "sha256": "d6dce72e106b48e2f8a7a68df4b1762275563d09173c27afa50143fdb8d5a88c",
       "site": "https://theanarchistlibrary.org",
       "icon": "🏴",
-      "license": "Anti-copyright texts: free to read, copy and share"
+      "license": "Anti-copyright texts: free to read, copy and share",
+      "blurb": "Thousands of texts on anarchism, history, ecology and politics, with an EPUB for each",
+      "langs": [
+        "en"
+      ]
     },
     {
       "id": "digital-library-india",
@@ -33,7 +45,16 @@
       "sha256": "5c0e6e884276be09ba595a0ad58cba3c1fe78239614877be359d5e8081c98908",
       "site": "https://archive.org/details/digitallibraryindia",
       "icon": "🪷",
-      "license": "Free to read scans of books published before 1930 (Digital Library of India, on the Internet Archive)"
+      "license": "Free to read scans of books published before 1930 (Digital Library of India, on the Internet Archive)",
+      "blurb": "Old books in Hindi, Sanskrit, Urdu, Bengali, Gujarati and English, scanned by Indian libraries",
+      "langs": [
+        "hi",
+        "en",
+        "sa",
+        "ur",
+        "bn",
+        "gu"
+      ]
     },
     {
       "id": "ecampus-ontario",
@@ -44,7 +65,33 @@
       "sha256": "38e18acdbce637ada601642e75e355e8928c8ae48b357674a7d41fc42f42513e",
       "site": "https://openlibrary.ecampusontario.ca",
       "icon": "🍁",
-      "license": "Open educational resources from Ontario colleges and universities, mostly Creative Commons"
+      "license": "Open educational resources from Ontario colleges and universities, mostly Creative Commons",
+      "blurb": "Free Canadian textbooks and course resources in English and French",
+      "langs": []
+    },
+    {
+      "id": "gutenberg",
+      "name": "Project Gutenberg",
+      "lang": "multi",
+      "version": 6,
+      "file": "sources/gutenberg.json",
+      "sha256": "539bbbf967d77c250e0d8aea8bb978194e5cb9b0308bc2c7b670b1c6acdaf03c",
+      "site": "https://www.gutenberg.org",
+      "icon": "📚",
+      "license": "Public domain",
+      "blurb": "Over 75,000 free classics, public domain",
+      "langs": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "ru",
+        "zh",
+        "ja",
+        "la"
+      ]
     },
     {
       "id": "internet-archive",
@@ -55,7 +102,22 @@
       "sha256": "299a89493b2be3b657e8e81f3db7abbb5ec1080fba9ca2e58fdbed0480d5f950",
       "site": "https://archive.org/details/texts",
       "icon": "🏛️",
-      "license": "Free to read scans (Internet Archive)"
+      "license": "Free to read scans (Internet Archive)",
+      "blurb": "",
+      "langs": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "ru",
+        "zh",
+        "ja",
+        "ar",
+        "hi",
+        "la"
+      ]
     },
     {
       "id": "libretexts",
@@ -66,7 +128,12 @@
       "sha256": "2f9204b164764e76b623544e22f02eb73c4ee2cef2ee2b1ccfa02391d5fde80e",
       "site": "https://libretexts.org",
       "icon": "🧪",
-      "license": "Open textbooks under Creative Commons licences or in the public domain (LibreTexts, a US non-profit)"
+      "license": "Open textbooks under Creative Commons licences or in the public domain (LibreTexts, a US non-profit)",
+      "blurb": "Thousands of free college textbooks: maths, sciences, humanities, business, medicine",
+      "langs": [
+        "en",
+        "es"
+      ]
     },
     {
       "id": "nasa-ebooks",
@@ -77,7 +144,11 @@
       "sha256": "179abfc0c2e5634457d181e21ec846ff50e48f45c9874ae0eb8ff0533a449b51",
       "site": "https://www.nasa.gov/ebooks",
       "icon": "🚀",
-      "license": "US government works, generally public domain (NASA History Series)"
+      "license": "US government works, generally public domain (NASA History Series)",
+      "blurb": "NASA's own history books: Apollo, the Shuttle, aeronautics and space science",
+      "langs": [
+        "en"
+      ]
     },
     {
       "id": "open-book-publishers",
@@ -88,7 +159,15 @@
       "sha256": "e5ebfb30a2b9e6e8fdcc25ee16894cdbd01f6fd01892523f885b592a254c3eaf",
       "site": "https://www.openbookpublishers.com",
       "icon": "📘",
-      "license": "Open-access academic books under Creative Commons licences (Open Book Publishers, Cambridge)"
+      "license": "Open-access academic books under Creative Commons licences (Open Book Publishers, Cambridge)",
+      "blurb": "Free academic books from a Cambridge open-access publisher: literature, history, philosophy, science",
+      "langs": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "la"
+      ]
     },
     {
       "id": "open-library",
@@ -99,7 +178,11 @@
       "sha256": "c9efbbafefb27ae220c96ca006f3629ba9738b6e8c2518f3f1b58d45982d6dbe",
       "site": "https://openlibrary.org",
       "icon": "📖",
-      "license": "Public domain: books first published in 1930 or earlier, scanned by the Internet Archive"
+      "license": "Public domain: books first published in 1930 or earlier, scanned by the Internet Archive",
+      "blurb": "",
+      "langs": [
+        "en"
+      ]
     },
     {
       "id": "openstax",
@@ -110,7 +193,13 @@
       "sha256": "78307786fdb289466f1b58e6366eea280ab9c5f9619265a22660580aca25c7ec",
       "site": "https://openstax.org",
       "icon": "🎓",
-      "license": "Free, openly licensed college and school textbooks (CC BY)"
+      "license": "Free, openly licensed college and school textbooks (CC BY)",
+      "blurb": "",
+      "langs": [
+        "en",
+        "es",
+        "pl"
+      ]
     },
     {
       "id": "punctum-books",
@@ -121,7 +210,15 @@
       "sha256": "f2f0089378af5b59fe5090efa7f300e0343750359b756cbfef7fc37c8dbf9d5d",
       "site": "https://punctumbooks.com",
       "icon": "📙",
-      "license": "Open-access books under Creative Commons licences (punctum books, an independent scholarly press)"
+      "license": "Open-access books under Creative Commons licences (punctum books, an independent scholarly press)",
+      "blurb": "Free, adventurous scholarly books: literature, art, philosophy and theory",
+      "langs": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "la"
+      ]
     },
     {
       "id": "unglue-it",
@@ -132,7 +229,9 @@
       "sha256": "506ad9b4d8a136af3046df03cd2e748e4e195e0051c45c7501bdae9fa9de453a",
       "site": "https://unglue.it",
       "icon": "📗",
-      "license": "Free ebooks: Creative Commons, open access and public domain (run by the Free Ebook Foundation)"
+      "license": "Free ebooks: Creative Commons, open access and public domain (run by the Free Ebook Foundation)",
+      "blurb": "Creative Commons and open-access books, many from university presses",
+      "langs": []
     },
     {
       "id": "wellcome-collection",
@@ -143,7 +242,19 @@
       "sha256": "afe8073384af7e3cb92f6136e6429b76f7e74874336e9c5e40ce9284ef0fbb19",
       "site": "https://wellcomecollection.org",
       "icon": "⚕️",
-      "license": "Digitised books in the public domain or under Creative Commons licences (Wellcome Collection, London)"
+      "license": "Digitised books in the public domain or under Creative Commons licences (Wellcome Collection, London)",
+      "blurb": "Old books on medicine, the body, plants, food, health and the mind, from a London museum and library",
+      "langs": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "la",
+        "pt",
+        "hi",
+        "ar"
+      ]
     },
     {
       "id": "wikibooks",
@@ -154,7 +265,11 @@
       "sha256": "0d61833c8de23de65f966df6efb267a5dd2201ee22869b9fd1ec771008da2eb3",
       "site": "https://en.wikibooks.org",
       "icon": "📗",
-      "license": "Free textbooks written by volunteers (CC BY-SA)"
+      "license": "Free textbooks written by volunteers (CC BY-SA)",
+      "blurb": "Open textbooks on computing, science, languages and more, written by volunteers",
+      "langs": [
+        "en"
+      ]
     },
     {
       "id": "wikisource-ar",
@@ -165,7 +280,11 @@
       "sha256": "4fc63bbaa2b19f5eee69d54878b15627367ba53868b8fd642f9deb9691af1b61",
       "site": "https://ar.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "ar"
+      ]
     },
     {
       "id": "wikisource-bn",
@@ -176,7 +295,11 @@
       "sha256": "03c162b9748fbc50aab2c8c2753fe6c7253ff4918f1f889d40ac7dab26161c53",
       "site": "https://bn.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "bn"
+      ]
     },
     {
       "id": "wikisource-de",
@@ -187,7 +310,11 @@
       "sha256": "4b96621f16fb4f6ebffb68dc8090e32cfbc610636fd7855d9d0a221e53dfd073",
       "site": "https://de.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "de"
+      ]
     },
     {
       "id": "wikisource-es",
@@ -198,7 +325,11 @@
       "sha256": "030c6da7a280349c9931868b617640badd25c41d92d092cffdbfcd5baa1609f2",
       "site": "https://es.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "es"
+      ]
     },
     {
       "id": "wikisource-fr",
@@ -209,7 +340,11 @@
       "sha256": "22de1fdc062ee1af0efa0c143db5389453ead1878f771d2aa8e5fa0393368e9e",
       "site": "https://fr.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "fr"
+      ]
     },
     {
       "id": "wikisource-he",
@@ -220,7 +355,11 @@
       "sha256": "c9648f806530ea76a402c75a94a44eecad44ec1489954b5aab198df857756ec8",
       "site": "https://he.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "he"
+      ]
     },
     {
       "id": "wikisource-hi",
@@ -231,7 +370,11 @@
       "sha256": "e8f856aaa87092b9ab464d8f212564ace6937214fe312fcf8f89c2d5ad8acd0e",
       "site": "https://hi.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "hi"
+      ]
     },
     {
       "id": "wikisource-it",
@@ -242,7 +385,11 @@
       "sha256": "f4987bf5e955b45424995fe4eaa1e8a0ab21568862f9bc944a7541d7a63ccef1",
       "site": "https://it.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "it"
+      ]
     },
     {
       "id": "wikisource-ko",
@@ -253,7 +400,11 @@
       "sha256": "fbc6ef171f881a96ef95873a31374e6b877bcf15023653908e5f910c06715645",
       "site": "https://ko.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "ko"
+      ]
     },
     {
       "id": "wikisource-pa",
@@ -264,7 +415,11 @@
       "sha256": "f39acb38aaf276c23f25c75e0a01290d0896a0f149f9891b401320199d85f136",
       "site": "https://pa.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "pa"
+      ]
     },
     {
       "id": "wikisource-pl",
@@ -275,7 +430,11 @@
       "sha256": "0ab018b070dff6810928393eff92f3b1e96217755a22f068ecaeb4b2e30e67f4",
       "site": "https://pl.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "pl"
+      ]
     },
     {
       "id": "wikisource-pt",
@@ -286,7 +445,11 @@
       "sha256": "7210c2535b1515a942030a9e9d3a50e9f369949f07b3f8e9858ae2d4facf8ad0",
       "site": "https://pt.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "pt"
+      ]
     },
     {
       "id": "wikisource-ru",
@@ -297,7 +460,11 @@
       "sha256": "dab78de20a6e2f7fa246d76df37e7d35cd778a95d3bde48ff0ab67e648ef762c",
       "site": "https://ru.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "ru"
+      ]
     },
     {
       "id": "wikisource-sa",
@@ -308,7 +475,11 @@
       "sha256": "fc029d259aafa61f193b53298848f33dce3fbe3200cbbec896208dc863c929ca",
       "site": "https://sa.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "sa"
+      ]
     },
     {
       "id": "wikisource-ta",
@@ -319,7 +490,11 @@
       "sha256": "4ba8948c12b2fc186bf7b9e870400074383ea8971688d16d3f1ac77c716d5ef8",
       "site": "https://ta.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "ta"
+      ]
     },
     {
       "id": "wikisource-te",
@@ -330,7 +505,11 @@
       "sha256": "3ef87552062def5fc57258a4d58c3f308d379c64a7d6c771a9236e36218c5a25",
       "site": "https://te.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "te"
+      ]
     },
     {
       "id": "wikisource-uk",
@@ -341,7 +520,11 @@
       "sha256": "a3df1069fe58056feb1619c3da3ca48184343579140854cc878b182e809c43c3",
       "site": "https://uk.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "uk"
+      ]
     },
     {
       "id": "wikisource-zh",
@@ -352,7 +535,11 @@
       "sha256": "9c75e8359d727db92ea62dc1baaf4f670920f5f8f019d17c7d572c6b3b707606",
       "site": "https://zh.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "zh"
+      ]
     },
     {
       "id": "wikisource",
@@ -363,7 +550,11 @@
       "sha256": "aff932b2d3bfe44007173776cb05552e3bbfc33b00a61a36a3aa8376a942e25f",
       "site": "https://en.wikisource.org",
       "icon": "📜",
-      "license": "Public domain and freely licensed texts"
+      "license": "Public domain and freely licensed texts",
+      "blurb": "",
+      "langs": [
+        "en"
+      ]
     }
   ],
   "packs": [
