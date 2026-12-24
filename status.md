@@ -15,11 +15,11 @@
 | Unglue.it (`unglue-it`) | skipped | – | – | – | – |
 | Wellcome Collection (`wellcome-collection`) | ✅ working | 10/10 | ✓ | ✓ | ✓ 122 pages |
 | Wikibooks (`wikibooks`) | ✅ working | 1/1 | ✓ | ✓ | – |
-| ويكي مصدر · Wikisource (Arabic) (`wikisource-ar`) | ✅ working | 3/3 | ✓ | ✓ | – |
+| ويكي مصدر · Wikisource (Arabic) (`wikisource-ar`) | ⚠️ partly | 2/3 | ✓ | ✓ | – |
 | উইকিসংকলন · Wikisource (Bengali) (`wikisource-bn`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | Wikisource (Deutsch) (`wikisource-de`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Español) (`wikisource-es`) | ✅ working | 4/4 | ✓ | ✓ | – |
-| Wikisource (Français) (`wikisource-fr`) | ✅ working | 4/4 | ✓ | ✓ | – |
+| Wikisource (Français) (`wikisource-fr`) | ⚠️ partly | 3/4 | ✓ | ✓ | – |
 | ויקיטקסט · Wikisource (Hebrew) (`wikisource-he`) | ✅ working | 2/2 | ✓ | ✓ | – |
 | विकिस्रोत · Wikisource (Hindi) (`wikisource-hi`) | ✅ working | 4/4 | ✓ | ✓ | – |
 | Wikisource (Italiano) (`wikisource-it`) | ✅ working | 4/4 | ✓ | ✓ | – |
@@ -33,4 +33,4 @@
 | వికీసోర్స్ · Wikisource (Telugu) (`wikisource-te`) | ✅ working | 2/2 | ✓ | ✓ | – |
 | Вікіджерела · Wikisource (Ukrainian) (`wikisource-uk`) | ✅ working | 3/3 | ✓ | ✓ | – |
 | 维基文库 · Wikisource (Chinese) (`wikisource-zh`) | ✅ working | 3/3 | ✓ | ✓ | – |
-| Wikisource (`wikisource`) | ✅ working | 4/4 | ✓ | ✓ | – |
+| Wikisource (`wikisource`) | ⚠️ partly | 2/4 | ✓ | ✓ | – |
