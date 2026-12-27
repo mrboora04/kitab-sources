@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T10:12:10.558Z",
+  "checkedAt": "2026-12-27T10:26:29.052Z",
   "sources": {
     "gutenberg": {
       "name": "Project Gutenberg",
@@ -10,7 +10,7 @@
           "label": "Popular",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 35
+          "ms": 39
         },
         {
           "key": "latest",
@@ -24,41 +24,41 @@
           "label": "Fiction",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 28
+          "ms": 39
         },
         {
           "key": "children",
           "label": "Children",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 40
+          "ms": 30
         },
         {
           "key": "poetry",
           "label": "Poetry",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 33
+          "ms": 38
         },
         {
           "key": "history",
           "label": "History",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 30
+          "ms": 36
         },
         {
           "key": "science",
           "label": "Science",
           "ok": false,
           "error": "The site answered 403",
-          "ms": 29
+          "ms": 37
         }
       ],
       "search": {
         "ok": false,
         "error": "The site answered 403",
-        "ms": 38
+        "ms": 37
       },
       "book": null,
       "ok": false,
@@ -75,7 +75,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 254
+          "ms": 268
         },
         {
           "key": "en",
@@ -83,7 +83,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 2
+          "ms": 4
         },
         {
           "key": "fr",
@@ -91,7 +91,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 1
+          "ms": 3
         },
         {
           "key": "es",
@@ -99,7 +99,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "pt",
@@ -115,7 +115,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "zu",
@@ -123,7 +123,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 4
         },
         {
           "key": "af",
@@ -131,7 +131,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "l1",
@@ -139,7 +139,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 3
+          "ms": 4
         },
         {
           "key": "l2",
@@ -147,7 +147,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "l3",
@@ -155,7 +155,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "l4",
@@ -171,14 +171,14 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 2
+          "ms": 3
         }
       ],
       "search": null,
       "book": {
         "ok": false,
         "error": "\"THE JUNGLE\": the book file is not an EPUB or PDF (application/epub+zip); \"A TERRIFYING DAY TO LOS ANGELES\": the book file is not an EPUB or PDF (application/epub+zip); \"Our Feelings Book\": the book file is not an EPUB or PDF (application/epub+zip)",
-        "ms": 2120
+        "ms": 2576
       },
       "ok": false,
       "working": false
@@ -203,7 +203,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 380
+          "ms": 741
         },
         {
           "key": "hindi",
@@ -211,7 +211,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 293
+          "ms": 377
         },
         {
           "key": "sanskrit",
@@ -219,7 +219,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 376
+          "ms": 285
         },
         {
           "key": "urdu",
@@ -227,7 +227,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 237
+          "ms": 1011
         },
         {
           "key": "bengali",
@@ -235,7 +235,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 920
+          "ms": 277
         },
         {
           "key": "gujarati",
@@ -243,26 +243,26 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 187
+          "ms": 1071
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 195
+        "ms": 421
       },
       "book": {
         "ok": true,
         "title": "తెలుగు-ఇంగ్లీషు నిఘంటువు (Telugu-English Dictionary)",
         "format": "EPUB",
         "tried": 1,
-        "ms": 8031
+        "ms": 15098
       },
       "pages": {
         "ok": true,
         "count": 976,
         "title": "తెలుగు-ఇంగ్లీషు నిఘంటువు (Telugu-English Dictionary)",
-        "ms": 6641
+        "ms": 13830
       },
       "ok": true,
       "working": true
@@ -277,20 +277,20 @@
           "ok": true,
           "count": 20,
           "covers": 0,
-          "ms": 389
+          "ms": 487
         }
       ],
       "search": {
         "ok": true,
         "count": 20,
-        "ms": 425
+        "ms": 527
       },
       "book": {
         "ok": true,
         "title": "Conception concourante d'engins spatiaux : Un manuel ouvert sur la conception de missions et l'ingénierie concourante",
         "format": "PDF",
         "tried": 1,
-        "ms": 1506
+        "ms": 1760
       },
       "ok": true,
       "working": true
@@ -305,7 +305,7 @@
           "ok": true,
           "count": 24,
           "covers": 18,
-          "ms": 1054
+          "ms": 657
         },
         {
           "key": "classics",
@@ -313,26 +313,26 @@
           "ok": true,
           "count": 24,
           "covers": 18,
-          "ms": 667
+          "ms": 434
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 489
+        "ms": 492
       },
       "book": {
         "ok": true,
         "title": "Goody Two-Shoes",
         "format": "EPUB",
         "tried": 1,
-        "ms": 1582
+        "ms": 4137
       },
       "pages": {
         "ok": true,
         "count": 16,
         "title": "Goody Two-Shoes",
-        "ms": 715
+        "ms": 1671
       },
       "ok": true,
       "working": true
@@ -347,7 +347,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 547
+          "ms": 315
         },
         {
           "key": "mathematics",
@@ -355,7 +355,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "chemistry",
@@ -363,7 +363,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "biology",
@@ -371,7 +371,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "physics",
@@ -379,7 +379,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "humanities",
@@ -395,7 +395,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 4
         },
         {
           "key": "business",
@@ -403,7 +403,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "medicine",
@@ -411,7 +411,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "engineering",
@@ -419,7 +419,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2
+          "ms": 3
         },
         {
           "key": "statistics",
@@ -435,7 +435,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 3
+          "ms": 2
         },
         {
           "key": "trades",
@@ -457,10 +457,10 @@
       "search": null,
       "book": {
         "ok": true,
-        "title": "Myth and Folklore: Heroes, Tricksters, and Zombies",
+        "title": "Time Series Analysis for Data Scientists",
         "format": "PDF",
         "tried": 1,
-        "ms": 729
+        "ms": 1278
       },
       "ok": true,
       "working": true
@@ -475,7 +475,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 224
+          "ms": 166
         },
         {
           "key": "history",
@@ -483,7 +483,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 0
+          "ms": 1
         }
       ],
       "search": null,
@@ -492,7 +492,7 @@
         "title": "Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmic Observation",
         "format": "PDF",
         "tried": 1,
-        "ms": 792
+        "ms": 899
       },
       "ok": true,
       "working": true
@@ -507,7 +507,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 179
+          "ms": 195
         },
         {
           "key": "literature",
@@ -588,13 +588,13 @@
         "title": "Authors at Work: Six Genetic Stories",
         "format": "PDF",
         "tried": 1,
-        "ms": 2830
+        "ms": 3134
       },
       "pages": {
         "ok": true,
         "count": 212,
         "title": "Authors at Work: Six Genetic Stories",
-        "ms": 2274
+        "ms": 2580
       },
       "ok": true,
       "working": true
@@ -609,7 +609,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 6118
+          "ms": 6364
         },
         {
           "key": "fiction",
@@ -617,7 +617,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 2770
+          "ms": 2405
         },
         {
           "key": "children",
@@ -625,7 +625,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1906
+          "ms": 688
         },
         {
           "key": "poetry",
@@ -633,7 +633,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 449
+          "ms": 1211
         },
         {
           "key": "history",
@@ -641,7 +641,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1238
+          "ms": 1940
         },
         {
           "key": "science",
@@ -649,7 +649,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1200
+          "ms": 1450
         },
         {
           "key": "philosophy",
@@ -657,26 +657,26 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 891
+          "ms": 992
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 1768
+        "ms": 4617
       },
       "book": {
         "ok": true,
         "title": "Pride and Prejudice",
         "format": "EPUB",
         "tried": 1,
-        "ms": 11999
+        "ms": 11301
       },
       "pages": {
         "ok": true,
         "count": 572,
         "title": "Pride and Prejudice",
-        "ms": 3630
+        "ms": 8450
       },
       "ok": true,
       "working": true
@@ -691,7 +691,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 290
+          "ms": 108
         },
         {
           "key": "new",
@@ -699,7 +699,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 371
+          "ms": 24
         },
         {
           "key": "es",
@@ -707,20 +707,20 @@
           "ok": true,
           "count": 11,
           "covers": 11,
-          "ms": 226
+          "ms": 21
         }
       ],
       "search": {
         "ok": true,
         "count": 3,
-        "ms": 95
+        "ms": 18
       },
       "book": {
         "ok": true,
         "title": "Additive Manufacturing Essentials",
         "format": "PDF",
         "tried": 1,
-        "ms": 196
+        "ms": 122
       },
       "ok": true,
       "working": true
@@ -735,7 +735,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 219
+          "ms": 209
         },
         {
           "key": "literature",
@@ -743,7 +743,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 1
+          "ms": 2
         },
         {
           "key": "arts",
@@ -767,7 +767,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 0
+          "ms": 1
         },
         {
           "key": "history",
@@ -791,7 +791,7 @@
           "ok": true,
           "count": 9,
           "covers": 9,
-          "ms": 0
+          "ms": 1
         },
         {
           "key": "education",
@@ -808,13 +808,13 @@
         "title": "ACK! KNOWLEDGE! WORK!",
         "format": "PDF",
         "tried": 1,
-        "ms": 3710
+        "ms": 4828
       },
       "pages": {
         "ok": true,
         "count": 137,
         "title": "ACK! KNOWLEDGE! WORK!",
-        "ms": 2990
+        "ms": 2254
       },
       "ok": true,
       "working": true
@@ -839,7 +839,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 329
+          "ms": 456
         },
         {
           "key": "medicine",
@@ -847,7 +847,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 363
+          "ms": 766
         },
         {
           "key": "anatomy",
@@ -855,7 +855,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 757
+          "ms": 765
         },
         {
           "key": "hygiene",
@@ -863,7 +863,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 268
+          "ms": 588
         },
         {
           "key": "botany",
@@ -871,7 +871,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 765
+          "ms": 593
         },
         {
           "key": "surgery",
@@ -879,7 +879,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 831
+          "ms": 826
         },
         {
           "key": "psychology",
@@ -887,7 +887,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 244
+          "ms": 772
         },
         {
           "key": "pharmacy",
@@ -895,7 +895,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 334
+          "ms": 587
         },
         {
           "key": "food",
@@ -903,7 +903,7 @@
           "ok": true,
           "count": 24,
           "covers": 24,
-          "ms": 238
+          "ms": 763
         },
         {
           "key": "alchemy",
@@ -911,26 +911,26 @@
           "ok": true,
           "count": 24,
           "covers": 23,
-          "ms": 364
+          "ms": 320
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 1006
+        "ms": 649
       },
       "book": {
         "ok": true,
         "title": "L'homoeopathie à l'Académie de médecine de Belgique en 1877 : réponse au défi de M. le professeur Crocq / par le docteur Gailliard.",
         "format": "PDF",
         "tried": 1,
-        "ms": 2157
+        "ms": 2319
       },
       "pages": {
         "ok": true,
         "count": 122,
         "title": "L'homoeopathie à l'Académie de médecine de Belgique en 1877 : réponse au défi de M. le professeur Crocq / par le docteur Gailliard.",
-        "ms": 371
+        "ms": 363
       },
       "ok": true,
       "working": true
@@ -945,20 +945,20 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 221
+          "ms": 322
         }
       ],
       "search": {
         "ok": true,
         "count": 26,
-        "ms": 202
+        "ms": 233
       },
       "book": {
         "ok": true,
         "title": "Using Wikibooks",
         "format": "PDF",
         "tried": 1,
-        "ms": 2614
+        "ms": 5417
       },
       "ok": true,
       "working": true
@@ -973,7 +973,7 @@
           "ok": true,
           "count": 11,
           "covers": 0,
-          "ms": 379
+          "ms": 376
         },
         {
           "key": "shir",
@@ -981,7 +981,7 @@
           "ok": true,
           "count": 27,
           "covers": 0,
-          "ms": 261
+          "ms": 273
         },
         {
           "key": "qissa",
@@ -989,22 +989,23 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 255
+          "ms": 194
         }
       ],
       "search": {
         "ok": true,
         "count": 13,
-        "ms": 439
+        "ms": 459
       },
       "book": {
-        "ok": false,
-        "error": "\"رواية\": the book file answered 403; \"تاريخ ابن معين رواية الدارمي\": the book file answered 403; \"صدقت ولكن كيف تلك رواية\": the book file answered 403",
-        "ms": 1096
+        "ok": true,
+        "title": "رواية",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 887
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-bn": {
       "name": "উইকিসংকলন · Wikisource (Bengali)",
@@ -1016,7 +1017,7 @@
           "ok": true,
           "count": 17,
           "covers": 0,
-          "ms": 406
+          "ms": 393
         },
         {
           "key": "kobita",
@@ -1024,7 +1025,7 @@
           "ok": true,
           "count": 7,
           "covers": 0,
-          "ms": 999
+          "ms": 320
         },
         {
           "key": "uponyas",
@@ -1032,22 +1033,23 @@
           "ok": true,
           "count": 46,
           "covers": 0,
-          "ms": 350
+          "ms": 313
         }
       ],
       "search": {
         "ok": true,
         "count": 13,
-        "ms": 239
+        "ms": 246
       },
       "book": {
-        "ok": false,
-        "error": "\"গল্প-দশক\": the book file answered 403; \"বিচিত্র গল্প (দ্বিতীয় ভাগ)\": the book file answered 403; \"পূর্ব-বাংলার গল্প\": the book file answered 403",
-        "ms": 459
+        "ok": true,
+        "title": "গল্প-দশক",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 778
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-de": {
       "name": "Wikisource (Deutsch)",
@@ -1059,7 +1061,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 304
+          "ms": 312
         },
         {
           "key": "maerchen",
@@ -1067,7 +1069,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 143
+          "ms": 172
         },
         {
           "key": "lyrik",
@@ -1075,7 +1077,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 169
+          "ms": 176
         },
         {
           "key": "drama",
@@ -1083,22 +1085,23 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 177
+          "ms": 160
         }
       ],
       "search": {
         "ok": true,
         "count": 35,
-        "ms": 292
+        "ms": 283
       },
       "book": {
-        "ok": false,
-        "error": "\"Das Schloß\": the book file answered 403; \"Die Waffen nieder!\": the book file answered 403; \"Der Stechlin\": the book file answered 403",
-        "ms": 459
+        "ok": true,
+        "title": "Das Schloß",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 811
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-es": {
       "name": "Wikisource (Español)",
@@ -1110,7 +1113,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 198
+          "ms": 263
         },
         {
           "key": "cuentos",
@@ -1118,7 +1121,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 167
+          "ms": 148
         },
         {
           "key": "poemas",
@@ -1126,7 +1129,7 @@
           "ok": true,
           "count": 47,
           "covers": 0,
-          "ms": 293
+          "ms": 247
         },
         {
           "key": "teatro",
@@ -1134,22 +1137,23 @@
           "ok": true,
           "count": 6,
           "covers": 0,
-          "ms": 104
+          "ms": 124
         }
       ],
       "search": {
         "ok": true,
-        "count": 26,
-        "ms": 226
+        "count": 27,
+        "ms": 247
       },
       "book": {
-        "ok": false,
-        "error": "\"Atalaya de la vida humana\": the book file answered 403; \"Ana Karenina\": the book file answered 403; \"Robinson Crusoe\": the book file answered 403",
-        "ms": 480
+        "ok": true,
+        "title": "Atalaya de la vida humana",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 797
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-fr": {
       "name": "Wikisource (Français)",
@@ -1161,7 +1165,7 @@
           "ok": true,
           "count": 46,
           "covers": 0,
-          "ms": 290
+          "ms": 254
         },
         {
           "key": "contes",
@@ -1169,7 +1173,7 @@
           "ok": true,
           "count": 43,
           "covers": 0,
-          "ms": 159
+          "ms": 128
         },
         {
           "key": "poemes",
@@ -1177,7 +1181,7 @@
           "ok": true,
           "count": 44,
           "covers": 0,
-          "ms": 169
+          "ms": 142
         },
         {
           "key": "theatre",
@@ -1185,22 +1189,23 @@
           "ok": true,
           "count": 48,
           "covers": 0,
-          "ms": 169
+          "ms": 163
         }
       ],
       "search": {
         "ok": true,
         "count": 40,
-        "ms": 272
+        "ms": 262
       },
       "book": {
-        "ok": false,
-        "error": "\"Vie et opinions de Tristram Shandy\": the book file answered 403; \"Le Vicomte de Bragelonne\": the book file answered 403; \"Vingt-quatre heures d’une femme sensible\": the book file answered 403",
-        "ms": 463
+        "ok": true,
+        "title": "Vie et opinions de Tristram Shandy",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 4212
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-he": {
       "name": "ויקיטקסט · Wikisource (Hebrew)",
@@ -1212,7 +1217,7 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 335
+          "ms": 254
         },
         {
           "key": "shirim",
@@ -1220,22 +1225,23 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 361
+          "ms": 344
         }
       ],
       "search": {
         "ok": true,
         "count": 1,
-        "ms": 273
+        "ms": 311
       },
       "book": {
-        "ok": false,
-        "error": "\"ספר סיפורי מעשיות\": the book file answered 403; \"מקראות גדולות שיר השירים\": the book file answered 403; \"שיר השירים רבה\": the book file answered 403",
-        "ms": 459
+        "ok": true,
+        "title": "ספר סיפורי מעשיות",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 814
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-hi": {
       "name": "विकिस्रोत · Wikisource (Hindi)",
@@ -1245,9 +1251,9 @@
           "key": "kahani",
           "label": "कहानियाँ · Stories",
           "ok": true,
-          "count": 24,
+          "count": 23,
           "covers": 0,
-          "ms": 308
+          "ms": 392
         },
         {
           "key": "kavita",
@@ -1255,7 +1261,7 @@
           "ok": true,
           "count": 12,
           "covers": 0,
-          "ms": 271
+          "ms": 308
         },
         {
           "key": "upanyas",
@@ -1263,7 +1269,7 @@
           "ok": true,
           "count": 24,
           "covers": 0,
-          "ms": 299
+          "ms": 243
         },
         {
           "key": "natak",
@@ -1271,22 +1277,23 @@
           "ok": true,
           "count": 18,
           "covers": 0,
-          "ms": 236
+          "ms": 248
         }
       ],
       "search": {
         "ok": true,
         "count": 12,
-        "ms": 214
+        "ms": 207
       },
       "book": {
-        "ok": false,
-        "error": "\"कहानी खत्म हो गई\": the book file answered 403; \"प्रेमचंद की सर्वश्रेष्ठ कहानियाँ\": the book file answered 403; \"जयशंकर प्रसाद की श्रेष्ठ कहानियां\": the book file answered 403",
-        "ms": 2700
+        "ok": true,
+        "title": "कहानी खत्म हो गई",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 1066
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-it": {
       "name": "Wikisource (Italiano)",
@@ -1298,7 +1305,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 258
+          "ms": 297
         },
         {
           "key": "racconti",
@@ -1306,7 +1313,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 199
+          "ms": 221
         },
         {
           "key": "poesie",
@@ -1314,7 +1321,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 223
+          "ms": 221
         },
         {
           "key": "teatro",
@@ -1322,22 +1329,23 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 204
+          "ms": 176
         }
       ],
       "search": {
         "ok": true,
         "count": 26,
-        "ms": 253
+        "ms": 243
       },
       "book": {
-        "ok": false,
-        "error": "\"Filocolo\": the book file answered 403; \"Don Chisciotte della Mancia\": the book file answered 403; \"Avventure di Robinson Crusoe\": the book file answered 403",
-        "ms": 459
+        "ok": true,
+        "title": "Filocolo",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 4380
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-ko": {
       "name": "위키문헌 · Wikisource (Korean)",
@@ -1349,30 +1357,31 @@
           "ok": true,
           "count": 15,
           "covers": 0,
-          "ms": 284
+          "ms": 397
         },
         {
           "key": "si",
           "label": "시 · Poems",
           "ok": true,
-          "count": 16,
+          "count": 15,
           "covers": 0,
-          "ms": 249
+          "ms": 251
         }
       ],
       "search": {
         "ok": true,
         "count": 4,
-        "ms": 278
+        "ms": 330
       },
       "book": {
-        "ok": false,
-        "error": "\"시와 소설 편집후기\": the book file answered 403; \"근대소설의 승리\": the book file answered 403; \"같잖은 소설로 문제\": the book file answered 403",
-        "ms": 4079
+        "ok": true,
+        "title": "시와 소설 편집후기",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 786
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-pa": {
       "name": "ਵਿਕੀਸਰੋਤ · Wikisource (Punjabi)",
@@ -1384,7 +1393,7 @@
           "ok": true,
           "count": 12,
           "covers": 0,
-          "ms": 310
+          "ms": 340
         },
         {
           "key": "kavita",
@@ -1392,22 +1401,23 @@
           "ok": true,
           "count": 10,
           "covers": 0,
-          "ms": 224
+          "ms": 217
         }
       ],
       "search": {
         "ok": true,
         "count": 9,
-        "ms": 194
+        "ms": 226
       },
       "book": {
-        "ok": false,
-        "error": "\"ਨਿੱਕੀ ਕਹਾਣੀ ਅਤੇ ਪੰਜਾਬੀ ਨਿੱਕੀ ਕਹਾਣੀ\": the book file answered 403; \"ਅਨੰਦਪੁਰੀ ਦੀ ਕਹਾਣੀ\": the book file answered 403; \"ਅਜ ਦੀ ਕਹਾਣੀ\": the book file answered 403",
-        "ms": 619
+        "ok": true,
+        "title": "ਨਿੱਕੀ ਕਹਾਣੀ ਅਤੇ ਪੰਜਾਬੀ ਨਿੱਕੀ ਕਹਾਣੀ",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 823
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-pl": {
       "name": "Wikiźródła · Wikisource (Polski)",
@@ -1417,9 +1427,9 @@
           "key": "powiesci",
           "label": "Powieści",
           "ok": true,
-          "count": 22,
+          "count": 23,
           "covers": 0,
-          "ms": 343
+          "ms": 479
         },
         {
           "key": "wiersze",
@@ -1427,7 +1437,7 @@
           "ok": true,
           "count": 45,
           "covers": 0,
-          "ms": 283
+          "ms": 315
         },
         {
           "key": "basnie",
@@ -1435,22 +1445,23 @@
           "ok": true,
           "count": 20,
           "covers": 0,
-          "ms": 409
+          "ms": 204
         }
       ],
       "search": {
         "ok": true,
         "count": 12,
-        "ms": 294
+        "ms": 271
       },
       "book": {
-        "ok": false,
-        "error": "\"Powieść\": the book file answered 403; \"O powieściach T. T. Jeża. Z rzutem oka na powieść w ogóle\": the book file answered 403; \"Zwycięzca (powieść)\": the book file answered 403",
-        "ms": 464
+        "ok": true,
+        "title": "Powieść",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 275
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-pt": {
       "name": "Wikisource (Português)",
@@ -1462,7 +1473,7 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 354
+          "ms": 223
         },
         {
           "key": "contos",
@@ -1470,7 +1481,7 @@
           "ok": true,
           "count": 6,
           "covers": 0,
-          "ms": 111
+          "ms": 136
         },
         {
           "key": "poemas",
@@ -1478,7 +1489,7 @@
           "ok": true,
           "count": 7,
           "covers": 0,
-          "ms": 137
+          "ms": 163
         },
         {
           "key": "teatro",
@@ -1486,22 +1497,23 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 105
+          "ms": 120
         }
       ],
       "search": {
         "ok": true,
         "count": 21,
-        "ms": 231
+        "ms": 223
       },
       "book": {
-        "ok": false,
-        "error": "\"Os Noivos (Alessandro Manzoni)\": the book file answered 403; \"O Macaco Cientista\": the book file answered 403; \"O Relojoeiro\": the book file answered 403",
-        "ms": 464
+        "ok": true,
+        "title": "Os Noivos (Alessandro Manzoni)",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 281
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-ru": {
       "name": "Wikisource (Русский)",
@@ -1513,7 +1525,7 @@
           "ok": true,
           "count": 35,
           "covers": 0,
-          "ms": 306
+          "ms": 387
         },
         {
           "key": "rasskazy",
@@ -1521,15 +1533,15 @@
           "ok": true,
           "count": 41,
           "covers": 0,
-          "ms": 217
+          "ms": 186
         },
         {
           "key": "stihi",
           "label": "Стихотворения",
           "ok": true,
-          "count": 47,
+          "count": 46,
           "covers": 0,
-          "ms": 230
+          "ms": 268
         },
         {
           "key": "pesy",
@@ -1537,22 +1549,23 @@
           "ok": true,
           "count": 16,
           "covers": 0,
-          "ms": 390
+          "ms": 370
         }
       ],
       "search": {
         "ok": true,
         "count": 24,
-        "ms": 363
+        "ms": 364
       },
       "book": {
-        "ok": false,
-        "error": "\"Братья Карамазовы (Достоевский)\": the book file answered 403; \"Обрыв (Гончаров)\": the book file answered 403; \"Картинки-невидимки (Андерсен; Ганзен)\": the book file answered 403",
-        "ms": 3009
+        "ok": true,
+        "title": "Братья Карамазовы (Достоевский)",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 3078
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-sa": {
       "name": "विकिस्रोतः · Wikisource (Sanskrit)",
@@ -1564,7 +1577,7 @@
           "ok": true,
           "count": 36,
           "covers": 0,
-          "ms": 285
+          "ms": 296
         },
         {
           "key": "purana",
@@ -1572,7 +1585,7 @@
           "ok": true,
           "count": 15,
           "covers": 0,
-          "ms": 203
+          "ms": 252
         },
         {
           "key": "kavya",
@@ -1580,22 +1593,23 @@
           "ok": true,
           "count": 31,
           "covers": 0,
-          "ms": 250
+          "ms": 332
         }
       ],
       "search": {
         "ok": true,
         "count": 11,
-        "ms": 239
+        "ms": 221
       },
       "book": {
-        "ok": false,
-        "error": "\"उपनिषदः\": the book file answered 403; \"जाबालदर्शन उपनिषद्\": the book file answered 403; \"परिव्रात् उपनिषद् (नारदपरिव्राजक)\": the book file answered 403",
-        "ms": 465
+        "ok": true,
+        "title": "उपनिषदः",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 864
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-ta": {
       "name": "விக்கிமூலம் · Wikisource (Tamil)",
@@ -1607,7 +1621,7 @@
           "ok": true,
           "count": 12,
           "covers": 0,
-          "ms": 336
+          "ms": 377
         },
         {
           "key": "kavithai",
@@ -1615,7 +1629,7 @@
           "ok": true,
           "count": 1,
           "covers": 0,
-          "ms": 304
+          "ms": 234
         },
         {
           "key": "novel",
@@ -1623,22 +1637,23 @@
           "ok": true,
           "count": 14,
           "covers": 0,
-          "ms": 263
+          "ms": 268
         }
       ],
       "search": {
         "ok": true,
         "count": 16,
-        "ms": 303
+        "ms": 304
       },
       "book": {
-        "ok": false,
-        "error": "\"ஸினிமாக் கதை\": the book file answered 403; \"ஔவையார் கதை\": the book file answered 403; \"கதை சொன்னவர் கதை 2\": the book file answered 403",
-        "ms": 466
+        "ok": true,
+        "title": "ஸினிமாக் கதை",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 789
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-te": {
       "name": "వికీసోర్స్ · Wikisource (Telugu)",
@@ -1650,7 +1665,7 @@
           "ok": true,
           "count": 7,
           "covers": 0,
-          "ms": 333
+          "ms": 308
         },
         {
           "key": "kavita",
@@ -1658,22 +1673,23 @@
           "ok": true,
           "count": 6,
           "covers": 0,
-          "ms": 267
+          "ms": 296
         }
       ],
       "search": {
         "ok": true,
         "count": 15,
-        "ms": 367
+        "ms": 292
       },
       "book": {
-        "ok": false,
-        "error": "\"గుణసుందరి కథ\": the book file answered 403; \"గులాబకావళి కథ\": the book file answered 403; \"చెంచిత కథ\": the book file answered 403",
-        "ms": 462
+        "ok": true,
+        "title": "గుణసుందరి కథ",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 773
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-uk": {
       "name": "Вікіджерела · Wikisource (Ukrainian)",
@@ -1685,7 +1701,7 @@
           "ok": true,
           "count": 28,
           "covers": 0,
-          "ms": 401
+          "ms": 431
         },
         {
           "key": "virshi",
@@ -1693,7 +1709,7 @@
           "ok": true,
           "count": 36,
           "covers": 0,
-          "ms": 250
+          "ms": 239
         },
         {
           "key": "povist",
@@ -1701,22 +1717,23 @@
           "ok": true,
           "count": 29,
           "covers": 0,
-          "ms": 346
+          "ms": 258
         }
       ],
       "search": {
         "ok": true,
         "count": 16,
-        "ms": 266
+        "ms": 282
       },
       "book": {
-        "ok": false,
-        "error": "\"Народні оповідання\": the book file answered 403; \"Дорош і інші оповідання\": the book file answered 403; \"Відьма та інші оповідання\": the book file answered 403",
-        "ms": 462
+        "ok": true,
+        "title": "Народні оповідання",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 809
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource-zh": {
       "name": "维基文库 · Wikisource (Chinese)",
@@ -1728,7 +1745,7 @@
           "ok": true,
           "count": 18,
           "covers": 0,
-          "ms": 290
+          "ms": 371
         },
         {
           "key": "shi",
@@ -1736,30 +1753,31 @@
           "ok": true,
           "count": 40,
           "covers": 0,
-          "ms": 298
+          "ms": 357
         },
         {
           "key": "shiji",
           "label": "史 · History",
           "ok": true,
-          "count": 9,
+          "count": 10,
           "covers": 0,
-          "ms": 402
+          "ms": 316
         }
       ],
       "search": {
         "ok": true,
-        "count": 8,
-        "ms": 249
+        "count": 9,
+        "ms": 274
       },
       "book": {
-        "ok": false,
-        "error": "\"張資平氏的「小說學」\": the book file answered 403; \"古小說鉤沈\": the book file answered 403; \"中國小說史略\": the book file answered 403",
-        "ms": 463
+        "ok": true,
+        "title": "張資平氏的「小說學」",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 416
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     },
     "wikisource": {
       "name": "Wikisource",
@@ -1771,7 +1789,7 @@
           "ok": true,
           "count": 50,
           "covers": 0,
-          "ms": 199
+          "ms": 245
         },
         {
           "key": "stories",
@@ -1779,7 +1797,7 @@
           "ok": true,
           "count": 34,
           "covers": 0,
-          "ms": 151
+          "ms": 170
         },
         {
           "key": "poems",
@@ -1787,7 +1805,7 @@
           "ok": true,
           "count": 39,
           "covers": 0,
-          "ms": 129
+          "ms": 163
         },
         {
           "key": "plays",
@@ -1795,22 +1813,23 @@
           "ok": true,
           "count": 49,
           "covers": 0,
-          "ms": 134
+          "ms": 151
         }
       ],
       "search": {
         "ok": true,
         "count": 45,
-        "ms": 260
+        "ms": 296
       },
       "book": {
-        "ok": false,
-        "error": "\"Les Misérables\": the book file answered 403; \"Cousin Betty\": the book file answered 403; \"Mardi\": the book file answered 403",
-        "ms": 460
+        "ok": true,
+        "title": "Les Misérables",
+        "format": "EPUB",
+        "tried": 1,
+        "ms": 1056
       },
-      "ok": false,
-      "working": null,
-      "blocked": "Lists and search work; the book files refuse GitHub's servers, so downloads cannot be checked from here (phones are not affected)"
+      "ok": true,
+      "working": true
     }
   }
 }
