@@ -1,7 +1,7 @@
 | Source | State | Lists | Search | Book download | Read now |
 |---|---|---|---|---|---|
 | Project Gutenberg (`gutenberg`) | ❔ blocks GitHub | 0/7 | ✗ The site answered 403 | – | – |
-| African Storybook (`african-storybook`) | ❌ not working | 13/13 | – | ✗ "THE JUNGLE": the book file is not an EPUB or PDF (application/epub+zip); "A TERRIFYING DAY TO LOS ANGELES": the book file is not an EPUB or PDF (application/epub+zip); "Our Feelings Book": the book file is not an EPUB or PDF (application/epub+zip) | – |
+| African Storybook (`african-storybook`) | ❌ not working | 13/13 | – | ✗ "LUGHA ZA MAISHA YETU": the book file is not an EPUB or PDF (application/epub+zip); "THE JUNGLE": the book file is not an EPUB or PDF (application/epub+zip); "A TERRIFYING DAY TO LOS ANGELES": the book file is not an EPUB or PDF (application/epub+zip) | – |
 | The Anarchist Library (`anarchist-library`) | skipped | – | – | – | – |
 | Digital Library of India (`digital-library-india`) | ✅ working | 6/6 | ✓ | ✓ | ✓ 976 pages |
 | eCampusOntario Open Library (`ecampus-ontario`) | ✅ working | 1/1 | ✓ | ✓ | – |
