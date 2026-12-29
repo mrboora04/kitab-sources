@@ -67,6 +67,7 @@ async function probeDownload(url, mirrored, whole) {
   if (res.status !== 200 && res.status !== 206) throw new Error(`the book file answered ${res.status}`);
   const head = buf.subarray(0, 5).toString('latin1');
   const kind = head.startsWith('%PDF') ? 'PDF' : head.startsWith('PK') ? 'EPUB' : '';
+  if (!buf.length) throw new Error(`the book file is empty (the site sent 0 bytes as ${res.headers.get('content-type') || 'unknown type'})`);
   if (!kind) throw new Error(`the book file is not an EPUB or PDF (${res.headers.get('content-type') || 'unknown type'})`);
   return kind;
 }

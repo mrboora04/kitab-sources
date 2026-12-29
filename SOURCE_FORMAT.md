@@ -149,3 +149,19 @@ Put `{lang}` in the search address. When the reader picks a language in Kitab's 
 ## Limits
 
 Files over 20 KB are refused. At most 60 books are read per page. Only `EPUB` and `PDF` downloads are used.
+
+## Shelves (`shelves.json`)
+
+The Browse home's shelves. Each shelf mixes lists from sources (`mix: [{ source, list }]`); `byLang` gives one
+shelf per chosen language. A shelf may also say which books belong on it, by the tags the sources send with
+each book (`map.tags`):
+
+```json
+{ "id": "science", "title": "Science", "mix": [ … ], "tags": { "avoid": ["fiction", "poetry"], "need": [] } }
+```
+
+- `avoid`: a book whose tags hold one of these words leaves the shelf (so a novel tagged *Science -- Fiction*
+  never shows under Science).
+- `need`: when given, a book stays only if a tag holds one of these words.
+- Words match whole words, in any case. A book with no tags stays, since there is nothing to judge it by.
+  Older Kitab versions ignore `tags`.
