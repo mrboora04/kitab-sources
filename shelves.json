@@ -381,7 +381,14 @@
           "source": "gutenberg",
           "list": "history"
         }
-      ]
+      ],
+      "tags": {
+        "avoid": [
+          "fiction",
+          "poetry",
+          "romance"
+        ]
+      }
     },
     {
       "id": "science",
@@ -395,7 +402,15 @@
           "source": "gutenberg",
           "list": "science"
         }
-      ]
+      ],
+      "tags": {
+        "avoid": [
+          "fiction",
+          "poetry",
+          "drama",
+          "romance"
+        ]
+      }
     },
     {
       "id": "philosophy",
@@ -405,7 +420,13 @@
           "source": "open-library",
           "list": "philosophy"
         }
-      ]
+      ],
+      "tags": {
+        "avoid": [
+          "fiction",
+          "poetry"
+        ]
+      }
     },
     {
       "id": "plays",
